@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us7000tz33",
     "emsc_20261118_0000319",
     "emsc_20261118_0000321",
     "us7000tz37",
@@ -785,17 +784,10 @@
     "us6000ue6n",
     "emsc_20261128_0000322",
     "emsc_20261128_0000323",
-    "us6000ue6v"
+    "us6000ue6v",
+    "emsc_20261128_0000333"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261127_0000041",
-      "mag": 4.1,
-      "place": "DODECANESE ISLANDS, GREECE",
-      "latitude": 37.77,
-      "longitude": 26.43,
-      "epoch_ms": 1795747449600
-    },
     {
       "id": "emsc_20261127_0000045",
       "mag": 4.2,
@@ -1187,6 +1179,14 @@
       "latitude": 15.689,
       "longitude": -95.553,
       "epoch_ms": 1795896510000
+    },
+    {
+      "id": "emsc_20261128_0000333",
+      "mag": 5.1,
+      "place": "MOLUCCA SEA",
+      "latitude": 2.8733,
+      "longitude": 126.8887,
+      "epoch_ms": 1795899809090
     }
   ]
 }
