@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261118_0000297",
     "us7000tz2w",
     "emsc_20261118_0000300",
     "us7000tz32",
@@ -785,17 +784,10 @@
     "us6000ue69",
     "emsc_20261128_0000310",
     "aka2026xovkoe",
-    "emsc_20261128_0000312"
+    "emsc_20261128_0000312",
+    "emsc_20261128_0000321"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000udt4",
-      "mag": 4.1,
-      "place": "64 km SSE of Ka\u015f, Turkey",
-      "latitude": 35.6479,
-      "longitude": 29.8422,
-      "epoch_ms": 1795735867918
-    },
     {
       "id": "emsc_20261127_0000004",
       "mag": 5.4,
@@ -1187,6 +1179,14 @@
       "latitude": 26.2373,
       "longitude": 143.6868,
       "epoch_ms": 1795893935317
+    },
+    {
+      "id": "emsc_20261128_0000321",
+      "mag": 5.0,
+      "place": "BRITISH COLUMBIA, CANADA",
+      "latitude": 59.8269,
+      "longitude": -128.7441,
+      "epoch_ms": 1795896814320
     }
   ]
 }
