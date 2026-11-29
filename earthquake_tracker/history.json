@@ -286,8 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261119_0000095",
-    "us6000ubys",
     "pr2026323000",
     "emsc_20261119_0000104",
     "emsc_20261119_0000120",
@@ -785,25 +783,11 @@
     "ew1795925340",
     "emsc_20261129_0000051",
     "ci41582168",
-    "emsc_20261129_0000055"
+    "emsc_20261129_0000055",
+    "emsc_20261129_0000057",
+    "emsc_20261129_0000058"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261127_0000202",
-      "mag": 4.0,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 13.817,
-      "longitude": -92.76,
-      "epoch_ms": 1795784354000
-    },
-    {
-      "id": "emsc_20261127_0000206",
-      "mag": 4.2,
-      "place": "BANDA SEA",
-      "latitude": -6.27,
-      "longitude": 130.88,
-      "epoch_ms": 1795786809000
-    },
     {
       "id": "emsc_20261127_0000249",
       "mag": 4.0,
@@ -1187,6 +1171,22 @@
       "latitude": -16.6633,
       "longitude": 167.1347,
       "epoch_ms": 1795925653610
+    },
+    {
+      "id": "emsc_20261129_0000057",
+      "mag": 4.1,
+      "place": "CENTRAL PERU",
+      "latitude": -14.74,
+      "longitude": -73.84,
+      "epoch_ms": 1795925776000
+    },
+    {
+      "id": "emsc_20261129_0000058",
+      "mag": 4.1,
+      "place": "OFFSHORE GUATEMALA",
+      "latitude": 13.687,
+      "longitude": -91.274,
+      "epoch_ms": 1795926266000
     }
   ]
 }
