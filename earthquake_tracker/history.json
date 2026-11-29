@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261119_0000260",
     "us6000uc2q",
     "us6000uc2t",
     "emsc_20261119_0000264",
@@ -785,17 +784,10 @@
     "emsc_20261129_0000115",
     "us6000ueaf",
     "emsc_20261129_0000151",
-    "us6000ueb2"
+    "us6000ueb2",
+    "emsc_20261129_0000173"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000019",
-      "mag": 4.4,
-      "place": "OFF E. COAST OF N. ISLAND, N.Z.",
-      "latitude": -35.7325,
-      "longitude": 178.2149,
-      "epoch_ms": 1795828126260
-    },
     {
       "id": "emsc_20261128_0000021",
       "mag": 5.2,
@@ -1187,6 +1179,14 @@
       "latitude": -6.64,
       "longitude": 125.56,
       "epoch_ms": 1795950838000
+    },
+    {
+      "id": "emsc_20261129_0000173",
+      "mag": 4.3,
+      "place": "OFF COAST OF CHIAPAS, MEXICO",
+      "latitude": 14.03,
+      "longitude": -93.829,
+      "epoch_ms": 1795958087000
     }
   ]
 }
