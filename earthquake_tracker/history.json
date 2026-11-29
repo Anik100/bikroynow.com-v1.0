@@ -286,8 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "nc75468702",
-    "emsc_20261120_0000092",
     "emsc_20261120_0000131",
     "emsc_20261120_0000133",
     "us6000uc82",
@@ -785,17 +783,11 @@
     "us6000ueci",
     "emsc_20261129_0000255",
     "us6000uecw",
-    "emsc_20261129_0000270"
+    "emsc_20261129_0000270",
+    "emsc_20261129_0000273",
+    "us6000ued7"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000222",
-      "mag": 4.0,
-      "place": "ANTOFAGASTA, CHILE",
-      "latitude": -23.35,
-      "longitude": -68.37,
-      "epoch_ms": 1795879018000
-    },
     {
       "id": "emsc_20261128_0000226",
       "mag": 4.0,
@@ -1187,6 +1179,14 @@
       "latitude": 13.967,
       "longitude": -93.883,
       "epoch_ms": 1795988181000
+    },
+    {
+      "id": "us6000ued7",
+      "mag": 4.9,
+      "place": "105 km ENE of Georgetown, Saint Helena",
+      "latitude": -7.7016,
+      "longitude": -13.484,
+      "epoch_ms": 1795988899654
     }
   ]
 }
