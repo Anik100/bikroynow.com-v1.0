@@ -286,8 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000ubz1",
-    "us6000ubz0",
     "emsc_20261119_0000169",
     "us6000ubzm",
     "emsc_20261119_0000171",
@@ -785,17 +783,11 @@
     "emsc_20261129_0000061",
     "us6000ue97",
     "emsc_20261129_0000066",
-    "emsc_20261129_0000068"
+    "emsc_20261129_0000068",
+    "us6000ue9f",
+    "emsc_20261129_0000069"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261127_0000302",
-      "mag": 4.0,
-      "place": "XIZANG-QINGHAI BORDER REGION",
-      "latitude": 32.65,
-      "longitude": 93.89,
-      "epoch_ms": 1795803970000
-    },
     {
       "id": "emsc_20261127_0000311",
       "mag": 4.4,
@@ -1187,6 +1179,14 @@
       "latitude": 2.7152,
       "longitude": 126.7107,
       "epoch_ms": 1795928067670
+    },
+    {
+      "id": "emsc_20261129_0000069",
+      "mag": 4.7,
+      "place": "SOUTH ISLAND OF NEW ZEALAND",
+      "latitude": -41.9066,
+      "longitude": 172.8102,
+      "epoch_ms": 1795928389430
     }
   ]
 }
