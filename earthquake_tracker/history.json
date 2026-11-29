@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000uc2t",
     "emsc_20261119_0000264",
     "emsc_20261119_0000280",
     "emsc_20261120_0000011",
@@ -785,17 +784,10 @@
     "emsc_20261129_0000151",
     "us6000ueb2",
     "emsc_20261129_0000173",
-    "emsc_20261129_0000178"
+    "emsc_20261129_0000178",
+    "emsc_20261129_0000190"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ue1d",
-      "mag": 4.7,
-      "place": "130 km NE of Bitung, Indonesia",
-      "latitude": 2.2665,
-      "longitude": 125.9667,
-      "epoch_ms": 1795829806461
-    },
     {
       "id": "emsc_20261128_0000045",
       "mag": 5.2,
@@ -1187,6 +1179,14 @@
       "latitude": 14.022,
       "longitude": -93.814,
       "epoch_ms": 1795960372000
+    },
+    {
+      "id": "emsc_20261129_0000190",
+      "mag": 4.0,
+      "place": "OFF COAST OF CHIAPAS, MEXICO",
+      "latitude": 14.009,
+      "longitude": -93.834,
+      "epoch_ms": 1795961631000
     }
   ]
 }
