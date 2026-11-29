@@ -286,8 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000uc5s",
-    "emsc_20261120_0000051",
     "emsc_20261120_0000070",
     "us6000uc6c",
     "emsc_20261120_0000074",
@@ -785,25 +783,11 @@
     "emsc_20261129_0000215",
     "emsc_20261129_0000221",
     "us6000uec7",
-    "emsc_20261129_0000170"
+    "emsc_20261129_0000170",
+    "emsc_20261129_0000243",
+    "emsc_20261129_0000242"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000112",
-      "mag": 4.0,
-      "place": "OFFSHORE GUERRERO, MEXICO",
-      "latitude": 16.186,
-      "longitude": -99.177,
-      "epoch_ms": 1795846066000
-    },
-    {
-      "id": "emsc_20261128_0000142",
-      "mag": 4.2,
-      "place": "NEAR COAST OF NICARAGUA",
-      "latitude": 12.143,
-      "longitude": -87.422,
-      "epoch_ms": 1795858084000
-    },
     {
       "id": "emsc_20261128_0000161",
       "mag": 4.2,
@@ -1187,6 +1171,22 @@
       "latitude": 53.6988,
       "longitude": 158.034,
       "epoch_ms": 1795971877471
+    },
+    {
+      "id": "emsc_20261129_0000243",
+      "mag": 4.1,
+      "place": "MINDANAO, PHILIPPINES",
+      "latitude": 5.65,
+      "longitude": 126.24,
+      "epoch_ms": 1795980994000
+    },
+    {
+      "id": "emsc_20261129_0000242",
+      "mag": 4.0,
+      "place": "FLORES REGION, INDONESIA",
+      "latitude": -8.32,
+      "longitude": 120.58,
+      "epoch_ms": 1795981186000
     }
   ]
 }
