@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000uc2q",
     "us6000uc2t",
     "emsc_20261119_0000264",
     "emsc_20261119_0000280",
@@ -785,17 +784,10 @@
     "us6000ueaf",
     "emsc_20261129_0000151",
     "us6000ueb2",
-    "emsc_20261129_0000173"
+    "emsc_20261129_0000173",
+    "emsc_20261129_0000178"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000021",
-      "mag": 5.2,
-      "place": "CHINA-LAOS BORDER REGION",
-      "latitude": 22.2443,
-      "longitude": 101.6903,
-      "epoch_ms": 1795828667630
-    },
     {
       "id": "us6000ue1d",
       "mag": 4.7,
@@ -1187,6 +1179,14 @@
       "latitude": 14.03,
       "longitude": -93.829,
       "epoch_ms": 1795958087000
+    },
+    {
+      "id": "emsc_20261129_0000178",
+      "mag": 4.1,
+      "place": "OFF COAST OF CHIAPAS, MEXICO",
+      "latitude": 14.022,
+      "longitude": -93.814,
+      "epoch_ms": 1795960372000
     }
   ]
 }
