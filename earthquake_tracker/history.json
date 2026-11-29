@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000uby4",
     "emsc_20261118_0000390",
     "emsc_20261119_0000060",
     "emsc_20261118_0000391",
@@ -785,17 +784,10 @@
     "us6000ue8s",
     "emsc_20261128_0000393",
     "emsc_20261129_0000034",
-    "emsc_20261129_0000048"
+    "emsc_20261129_0000048",
+    "ew1795925340"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261127_0000172",
-      "mag": 5.2,
-      "place": "NEAR EAST COAST OF KAMCHATKA",
-      "latitude": 51.6309,
-      "longitude": 158.9324,
-      "epoch_ms": 1795777349130
-    },
     {
       "id": "emsc_20261127_0000200",
       "mag": 4.7,
@@ -1187,6 +1179,14 @@
       "latitude": -35.9585,
       "longitude": 178.4101,
       "epoch_ms": 1795919279301
+    },
+    {
+      "id": "ew1795925340",
+      "mag": 4.1,
+      "place": "6 km WSW of Hermosa Beach, California",
+      "latitude": 33.8394,
+      "longitude": -118.4631,
+      "epoch_ms": 1795925340000
     }
   ]
 }
