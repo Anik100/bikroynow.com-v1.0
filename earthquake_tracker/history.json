@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000ubxb",
     "emsc_20261119_0000010",
     "us6000ubxa",
     "emsc_20261119_0000017",
@@ -785,17 +784,10 @@
     "us6000ue7w",
     "emsc_20261129_0000015",
     "emsc_20261129_0000016",
-    "us6000ue8e"
+    "us6000ue8e",
+    "emsc_20261129_0000018"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261127_0000086",
-      "mag": 4.3,
-      "place": "NEAR EAST COAST OF HONSHU, JAPAN",
-      "latitude": 37.4,
-      "longitude": 141.9,
-      "epoch_ms": 1795756230000
-    },
     {
       "id": "emsc_20261127_0000103",
       "mag": 4.2,
@@ -1187,6 +1179,14 @@
       "latitude": 15.977,
       "longitude": -98.655,
       "epoch_ms": 1795913948000
+    },
+    {
+      "id": "emsc_20261129_0000018",
+      "mag": 5.4,
+      "place": "MOLUCCA SEA",
+      "latitude": 2.8689,
+      "longitude": 126.9231,
+      "epoch_ms": 1795915852460
     }
   ]
 }
