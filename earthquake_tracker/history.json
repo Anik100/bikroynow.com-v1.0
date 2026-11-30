@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261120_0000197",
     "emsc_20261120_0000198",
     "emsc_20261120_0000202",
     "us6000uc96",
@@ -785,17 +784,10 @@
     "aka2026xrhsko",
     "emsc_20261130_0000031",
     "emsc_20261130_0000034",
-    "emsc_20261130_0000036"
+    "emsc_20261130_0000036",
+    "emsc_20261130_0000037"
   ],
   "recent_posted_events": [
-    {
-      "id": "ew1795894880",
-      "mag": 4.8,
-      "place": "8 km WSW of Hermosa Beach, California",
-      "latitude": 33.8377,
-      "longitude": -118.4873,
-      "epoch_ms": 1795894881000
-    },
     {
       "id": "us6000ue69",
       "mag": 4.5,
@@ -1187,6 +1179,14 @@
       "latitude": 52.08,
       "longitude": 177.3214,
       "epoch_ms": 1796008372100
+    },
+    {
+      "id": "emsc_20261130_0000037",
+      "mag": 5.6,
+      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
+      "latitude": 51.7667,
+      "longitude": 177.0082,
+      "epoch_ms": 1796009707213
     }
   ]
 }
