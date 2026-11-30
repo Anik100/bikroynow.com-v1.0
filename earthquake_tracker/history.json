@@ -291,7 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "emsc_20261122_0000296",
     "us6000ucuj",
     "emsc_20261122_0000297",
     "emsc_20261122_0000299",
@@ -790,17 +789,10 @@
     "emsc_20261130_0000312",
     "aka2026xsoptq",
     "aka2026xsosfy",
-    "emsc_20261130_0000313"
+    "emsc_20261130_0000313",
+    "emsc_20261130_0000315"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000006",
-      "mag": 4.0,
-      "place": "MINDANAO, PHILIPPINES",
-      "latitude": 7.8,
-      "longitude": 126.68,
-      "epoch_ms": 1795999898000
-    },
     {
       "id": "emsc_20261130_0000014",
       "mag": 4.1,
@@ -1192,6 +1184,14 @@
       "latitude": 51.721,
       "longitude": 176.929,
       "epoch_ms": 1796067560230
+    },
+    {
+      "id": "emsc_20261130_0000315",
+      "mag": 4.3,
+      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
+      "latitude": 51.536,
+      "longitude": 177.016,
+      "epoch_ms": 1796069298656
     }
   ]
 }
