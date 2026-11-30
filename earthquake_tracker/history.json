@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000uc96",
     "emsc_20261120_0000226",
     "us6000uc9c",
     "emsc_20261120_0000245",
@@ -785,17 +784,10 @@
     "emsc_20261130_0000036",
     "emsc_20261130_0000037",
     "us6000ueee",
-    "us6000uee7"
+    "us6000uee7",
+    "aka2026xricsz"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ue69",
-      "mag": 4.5,
-      "place": "Bonin Islands, Japan region",
-      "latitude": 26.2373,
-      "longitude": 143.6868,
-      "epoch_ms": 1795893935317
-    },
     {
       "id": "emsc_20261128_0000321",
       "mag": 5.0,
@@ -1187,6 +1179,14 @@
       "latitude": 51.7667,
       "longitude": 177.0082,
       "epoch_ms": 1796009707213
+    },
+    {
+      "id": "aka2026xricsz",
+      "mag": 5.0,
+      "place": "277 km ESE of Attu Station, Alaska",
+      "latitude": 51.845,
+      "longitude": 176.921,
+      "epoch_ms": 1796009082199
     }
   ]
 }
