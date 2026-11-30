@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261120_0000245",
     "emsc_20261120_0000252",
     "emsc_20261120_0000269",
     "us6000ucd6",
@@ -785,17 +784,10 @@
     "us6000uee7",
     "aka2026xricsz",
     "aka2026xrigaf",
-    "aka2026xrjakc"
+    "aka2026xrjakc",
+    "aka2026xriwbs"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000322",
-      "mag": 4.3,
-      "place": "SERAM, INDONESIA",
-      "latitude": -3.59,
-      "longitude": 128.34,
-      "epoch_ms": 1795897238000
-    },
     {
       "id": "emsc_20261128_0000323",
       "mag": 4.1,
@@ -1187,6 +1179,14 @@
       "latitude": 57.44,
       "longitude": -154.585,
       "epoch_ms": 1796010719951
+    },
+    {
+      "id": "aka2026xriwbs",
+      "mag": 4.8,
+      "place": "297 km ESE of Attu Station, Alaska",
+      "latitude": 51.856,
+      "longitude": 177.237,
+      "epoch_ms": 1796010437496
     }
   ]
 }
