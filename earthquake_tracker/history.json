@@ -286,9 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261120_0000169",
-    "ci41364111",
-    "emsc_20261120_0000181",
     "emsc_20261120_0000192",
     "emsc_20261120_0000197",
     "emsc_20261120_0000198",
@@ -785,17 +782,12 @@
     "us6000uee1",
     "attpaoox",
     "us6000uee5",
-    "us6000ueea"
+    "us6000ueea",
+    "aka2026xrhsko",
+    "emsc_20261130_0000031",
+    "emsc_20261130_0000034"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ue5a",
-      "mag": 4.3,
-      "place": "5 km NE of Imabetsu, Japan",
-      "latitude": 41.206,
-      "longitude": 140.5379,
-      "epoch_ms": 1795888286867
-    },
     {
       "id": "ew1795894880",
       "mag": 4.8,
@@ -1187,6 +1179,14 @@
       "latitude": 51.5397,
       "longitude": 176.7658,
       "epoch_ms": 1796008691468
+    },
+    {
+      "id": "emsc_20261130_0000034",
+      "mag": 6.2,
+      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
+      "latitude": 52.08,
+      "longitude": 177.3214,
+      "epoch_ms": 1796008372100
     }
   ]
 }
