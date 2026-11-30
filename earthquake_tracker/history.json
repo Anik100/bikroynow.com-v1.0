@@ -291,7 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "emsc_20261122_0000081",
     "emsc_20261122_0000083",
     "emsc_20261122_0000090",
     "emsc_20261122_0000094",
@@ -790,17 +789,10 @@
     "aka2026xsbbta",
     "emsc_20261130_0000189",
     "us6000uei0",
-    "us6000uehy"
+    "us6000uehy",
+    "pt26334002"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261129_0000190",
-      "mag": 4.0,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 14.009,
-      "longitude": -93.834,
-      "epoch_ms": 1795961631000
-    },
     {
       "id": "emsc_20261129_0000201",
       "mag": 4.2,
@@ -1192,6 +1184,14 @@
       "latitude": 52.1757,
       "longitude": 177.0991,
       "epoch_ms": 1796043600599
+    },
+    {
+      "id": "pt26334002",
+      "mag": 6.8,
+      "place": "8 km SW of Juli\u00e1n Grajales, Mexico",
+      "latitude": 16.367,
+      "longitude": -93.758,
+      "epoch_ms": 1796045759000
     }
   ]
 }
