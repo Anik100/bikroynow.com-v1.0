@@ -286,8 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261121_0000060",
-    "aka2026xaubpp",
     "emsc_20261121_0000075",
     "emsc_20261121_0000083",
     "us6000uchd",
@@ -785,17 +783,11 @@
     "aka2026xrllnl",
     "emsc_20261130_0000072",
     "aka2026xrlrzq",
-    "aka2026xrlxje"
+    "aka2026xrlxje",
+    "emsc_20261130_0000074",
+    "attpauwe"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ue8s",
-      "mag": 5.1,
-      "place": "182 km N of Hicks Bay, New Zealand",
-      "latitude": -35.9585,
-      "longitude": 178.4101,
-      "epoch_ms": 1795919279301
-    },
     {
       "id": "ew1795925340",
       "mag": 4.1,
@@ -1187,6 +1179,14 @@
       "latitude": 51.712,
       "longitude": 177.33,
       "epoch_ms": 1796015907321
+    },
+    {
+      "id": "attpauwe",
+      "mag": 5.5,
+      "place": "274 km SSE of Attu Station, Alaska",
+      "latitude": 50.798,
+      "longitude": 175.409,
+      "epoch_ms": 1796016110000
     }
   ]
 }
