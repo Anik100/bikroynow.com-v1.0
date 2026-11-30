@@ -291,8 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "emsc_20261122_0000077",
-    "us6000ucqu",
     "emsc_20261122_0000080",
     "emsc_20261122_0000081",
     "emsc_20261122_0000083",
@@ -790,17 +788,11 @@
     "emsc_20261130_0000169",
     "emsc_20261130_0000182",
     "emsc_20261130_0000188",
-    "aka2026xsbbta"
+    "aka2026xsbbta",
+    "emsc_20261130_0000189",
+    "us6000uei0"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261129_0000178",
-      "mag": 4.1,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 14.022,
-      "longitude": -93.814,
-      "epoch_ms": 1795960372000
-    },
     {
       "id": "emsc_20261129_0000190",
       "mag": 4.0,
@@ -1192,6 +1184,14 @@
       "latitude": 51.8514,
       "longitude": 176.8836,
       "epoch_ms": 1796043200350
+    },
+    {
+      "id": "us6000uei0",
+      "mag": 5.0,
+      "place": "275 km ESE of Attu Station, Alaska",
+      "latitude": 52.1757,
+      "longitude": 177.0991,
+      "epoch_ms": 1796043600599
     }
   ]
 }
