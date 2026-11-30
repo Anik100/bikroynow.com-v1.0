@@ -286,8 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261120_0000226",
-    "us6000uc9c",
     "emsc_20261120_0000245",
     "emsc_20261120_0000252",
     "emsc_20261120_0000269",
@@ -785,17 +783,11 @@
     "emsc_20261130_0000037",
     "us6000ueee",
     "us6000uee7",
-    "aka2026xricsz"
+    "aka2026xricsz",
+    "aka2026xrigaf",
+    "aka2026xrjakc"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000321",
-      "mag": 5.0,
-      "place": "BRITISH COLUMBIA, CANADA",
-      "latitude": 59.8269,
-      "longitude": -128.7441,
-      "epoch_ms": 1795896814320
-    },
     {
       "id": "emsc_20261128_0000322",
       "mag": 4.3,
@@ -1187,6 +1179,14 @@
       "latitude": 51.845,
       "longitude": 176.921,
       "epoch_ms": 1796009082199
+    },
+    {
+      "id": "aka2026xrjakc",
+      "mag": 4.6,
+      "place": "16 km SSW of Karluk, Alaska",
+      "latitude": 57.44,
+      "longitude": -154.585,
+      "epoch_ms": 1796010719951
     }
   ]
 }
