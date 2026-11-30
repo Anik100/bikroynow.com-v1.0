@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261120_0000283",
     "emsc_20261120_0000296",
     "emsc_20261120_0000303",
     "emsc_20261120_0000304",
@@ -785,17 +784,10 @@
     "aka2026xriwbs",
     "emsc_20261130_0000044",
     "emsc_20261130_0000046",
-    "aka2026xrjcov"
+    "aka2026xrjcov",
+    "emsc_20261130_0000047"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000333",
-      "mag": 5.1,
-      "place": "MOLUCCA SEA",
-      "latitude": 2.8733,
-      "longitude": 126.8887,
-      "epoch_ms": 1795899809090
-    },
     {
       "id": "emsc_20261128_0000336",
       "mag": 4.1,
@@ -1187,6 +1179,14 @@
       "latitude": 51.673,
       "longitude": 176.973,
       "epoch_ms": 1796010870675
+    },
+    {
+      "id": "emsc_20261130_0000047",
+      "mag": 4.3,
+      "place": "MINDANAO, PHILIPPINES",
+      "latitude": 5.17,
+      "longitude": 125.58,
+      "epoch_ms": 1796011786000
     }
   ]
 }
