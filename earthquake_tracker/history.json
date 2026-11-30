@@ -291,7 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "us6000ucrp",
     "emsc_20261122_0000132",
     "emsc_20261122_0000138",
     "emsc_20261122_0000148",
@@ -790,17 +789,10 @@
     "us6000ueit",
     "emsc_20261130_0000241",
     "emsc_20261130_0000252",
-    "emsc_20261130_0000255"
+    "emsc_20261130_0000255",
+    "emsc_20261130_0000258"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000uec7",
-      "mag": 4.5,
-      "place": "61 km NNW of Yelizovo, Russia",
-      "latitude": 53.6988,
-      "longitude": 158.034,
-      "epoch_ms": 1795971877471
-    },
     {
       "id": "emsc_20261129_0000243",
       "mag": 4.1,
@@ -1192,6 +1184,14 @@
       "latitude": -4.67,
       "longitude": 139.04,
       "epoch_ms": 1796058603000
+    },
+    {
+      "id": "emsc_20261130_0000258",
+      "mag": 4.1,
+      "place": "NEAR N COAST OF PAPUA, INDONESIA",
+      "latitude": -1.82,
+      "longitude": 139.69,
+      "epoch_ms": 1796060033000
     }
   ]
 }
