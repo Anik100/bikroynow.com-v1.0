@@ -286,9 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261121_0000178",
-    "emsc_20261121_0000195",
-    "pt26325053",
     "us6000ucmn",
     "emsc_20261121_0000201",
     "pr2026325000",
@@ -785,17 +782,12 @@
     "aka2026xrpnvm",
     "emsc_20261130_0000106",
     "us6000ueg9",
-    "emsc_20261130_0000109"
+    "emsc_20261130_0000109",
+    "emsc_20261130_0000110",
+    "us6000uegc",
+    "aka2026xrpueh"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261129_0000068",
-      "mag": 5.0,
-      "place": "MOLUCCA SEA",
-      "latitude": 2.7152,
-      "longitude": 126.7107,
-      "epoch_ms": 1795928067670
-    },
     {
       "id": "emsc_20261129_0000069",
       "mag": 4.7,
@@ -1187,6 +1179,14 @@
       "latitude": -28.0903,
       "longitude": -177.8762,
       "epoch_ms": 1796022738860
+    },
+    {
+      "id": "aka2026xrpueh",
+      "mag": 4.2,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "latitude": 51.811,
+      "longitude": 177.274,
+      "epoch_ms": 1796022883418
     }
   ]
 }
