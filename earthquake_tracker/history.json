@@ -291,8 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "emsc_20261122_0000313",
-    "emsc_20261122_0000315",
     "emsc_20261122_0000325",
     "emsc_20261123_0000001",
     "us6000ucv1",
@@ -790,17 +788,11 @@
     "aka2026xsqcuj",
     "emsc_20261130_0000319",
     "us6000ueli",
-    "emsc_20261130_0000340"
+    "emsc_20261130_0000340",
+    "emsc_20261130_0000349",
+    "us6000uemg"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000017",
-      "mag": 4.7,
-      "place": "COSTA RICA",
-      "latitude": 8.1754,
-      "longitude": -83.1205,
-      "epoch_ms": 1796003377000
-    },
     {
       "id": "emsc_20261130_0000026",
       "mag": 5.2,
@@ -1192,6 +1184,14 @@
       "latitude": 51.544,
       "longitude": 176.836,
       "epoch_ms": 1796070260065
+    },
+    {
+      "id": "us6000uemg",
+      "mag": 5.0,
+      "place": "South Sandwich Islands region",
+      "latitude": -58.2301,
+      "longitude": -26.1739,
+      "epoch_ms": 1796075555625
     }
   ]
 }
