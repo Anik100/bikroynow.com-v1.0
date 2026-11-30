@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000ucly",
     "emsc_20261121_0000150",
     "emsc_20261121_0000156",
     "emsc_20261121_0000167",
@@ -785,17 +784,10 @@
     "emsc_20261130_0000098",
     "attpaz4b",
     "emsc_20261130_0000100",
-    "us6000ueg6"
+    "us6000ueg6",
+    "aka2026xrplmk"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ue97",
-      "mag": 5.0,
-      "place": "36 km WNW of Naha, Japan",
-      "latitude": 26.3381,
-      "longitude": 127.3433,
-      "epoch_ms": 1795925831625
-    },
     {
       "id": "emsc_20261129_0000066",
       "mag": 4.3,
@@ -1187,6 +1179,14 @@
       "latitude": 52.242,
       "longitude": 177.386,
       "epoch_ms": 1796021579000
+    },
+    {
+      "id": "aka2026xrplmk",
+      "mag": 5.0,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "latitude": 51.63,
+      "longitude": 177.142,
+      "epoch_ms": 1796022282829
     }
   ]
 }
