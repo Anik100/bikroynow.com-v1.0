@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "emsc_20261120_0000316",
     "us6000ucf0",
     "emsc_20261120_0000320",
     "emsc_20261120_0000323",
@@ -785,17 +784,10 @@
     "emsc_20261129_0000303",
     "aka2026xrizyy",
     "emsc_20261130_0000042",
-    "emsc_20261130_0000053"
+    "emsc_20261130_0000053",
+    "emsc_20261130_0000055"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000336",
-      "mag": 4.1,
-      "place": "KEPULAUAN TALAUD, INDONESIA",
-      "latitude": 3.27,
-      "longitude": 126.95,
-      "epoch_ms": 1795900364000
-    },
     {
       "id": "emsc_20261128_0000337",
       "mag": 4.9,
@@ -1187,6 +1179,14 @@
       "latitude": 5.17,
       "longitude": 125.58,
       "epoch_ms": 1796011786000
+    },
+    {
+      "id": "emsc_20261130_0000055",
+      "mag": 4.2,
+      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
+      "latitude": 51.762,
+      "longitude": 177.038,
+      "epoch_ms": 1796012721733
     }
   ]
 }
