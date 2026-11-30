@@ -291,7 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "emsc_20261122_0000244",
     "us6000uctj",
     "emsc_20261122_0000250",
     "emsc_20261122_0000259",
@@ -790,17 +789,10 @@
     "emsc_20261130_0000281",
     "emsc_20261130_0000283",
     "emsc_20261130_0000289",
-    "emsc_20261130_0000290"
+    "emsc_20261130_0000290",
+    "emsc_20261130_0000292"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261129_0000270",
-      "mag": 4.1,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 13.967,
-      "longitude": -93.883,
-      "epoch_ms": 1795988181000
-    },
     {
       "id": "us6000ued7",
       "mag": 4.9,
@@ -1192,6 +1184,14 @@
       "latitude": 36.4207,
       "longitude": 71.002,
       "epoch_ms": 1796062567254
+    },
+    {
+      "id": "emsc_20261130_0000292",
+      "mag": 4.7,
+      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
+      "latitude": 51.6823,
+      "longitude": 176.7162,
+      "epoch_ms": 1796066258723
     }
   ]
 }
