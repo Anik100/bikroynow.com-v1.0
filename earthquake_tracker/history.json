@@ -291,7 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "emsc_20261122_0000325",
     "emsc_20261123_0000001",
     "us6000ucv1",
     "us6000ucv4",
@@ -790,17 +789,10 @@
     "us6000ueli",
     "emsc_20261130_0000340",
     "emsc_20261130_0000349",
-    "us6000uemg"
+    "us6000uemg",
+    "emsc_20261130_0000359"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000026",
-      "mag": 5.2,
-      "place": "NORTHWESTERN KASHMIR",
-      "latitude": 35.409,
-      "longitude": 76.6986,
-      "epoch_ms": 1796006910060
-    },
     {
       "id": "attpaoox",
       "mag": 7.5,
@@ -1192,6 +1184,14 @@
       "latitude": -58.2301,
       "longitude": -26.1739,
       "epoch_ms": 1796075555625
+    },
+    {
+      "id": "emsc_20261130_0000359",
+      "mag": 4.0,
+      "place": "NEAR N COAST OF NEW GUINEA, PNG.",
+      "latitude": -2.58,
+      "longitude": 141.03,
+      "epoch_ms": 1796077080000
     }
   ]
 }
