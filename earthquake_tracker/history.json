@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "aka2026xblysq",
     "emsc_20261121_0000178",
     "emsc_20261121_0000195",
     "pt26325053",
@@ -785,17 +784,10 @@
     "aka2026xrplmk",
     "aka2026xrpnvm",
     "emsc_20261130_0000106",
-    "us6000ueg9"
+    "us6000ueg9",
+    "emsc_20261130_0000109"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261129_0000066",
-      "mag": 4.3,
-      "place": "BANDA SEA",
-      "latitude": -6.57,
-      "longitude": 129.87,
-      "epoch_ms": 1795927797000
-    },
     {
       "id": "emsc_20261129_0000068",
       "mag": 5.0,
@@ -1187,6 +1179,14 @@
       "latitude": 51.63,
       "longitude": 177.142,
       "epoch_ms": 1796022282829
+    },
+    {
+      "id": "emsc_20261130_0000109",
+      "mag": 5.2,
+      "place": "KERMADEC ISLANDS REGION",
+      "latitude": -28.0903,
+      "longitude": -177.8762,
+      "epoch_ms": 1796022738860
     }
   ]
 }
