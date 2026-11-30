@@ -291,7 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "emsc_20261122_0000297",
     "emsc_20261122_0000299",
     "us6000ucuk",
     "emsc_20261122_0000303",
@@ -790,17 +789,10 @@
     "aka2026xsosfy",
     "emsc_20261130_0000313",
     "emsc_20261130_0000315",
-    "aka2026xsppcv"
+    "aka2026xsppcv",
+    "aka2026xsqcuj"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000014",
-      "mag": 4.1,
-      "place": "GREENLAND SEA",
-      "latitude": 73.9392,
-      "longitude": 4.964,
-      "epoch_ms": 1796002765670
-    },
     {
       "id": "emsc_20261130_0000017",
       "mag": 4.7,
@@ -1192,6 +1184,14 @@
       "latitude": 51.536,
       "longitude": 177.016,
       "epoch_ms": 1796069298656
+    },
+    {
+      "id": "aka2026xsqcuj",
+      "mag": 5.5,
+      "place": "288 km ESE of Attu Station, Alaska",
+      "latitude": 51.544,
+      "longitude": 176.836,
+      "epoch_ms": 1796070260065
     }
   ]
 }
