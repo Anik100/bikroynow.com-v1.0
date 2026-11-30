@@ -286,7 +286,6 @@
     "122124579243450344_1152222154076510"
   ],
   "posted_ids": [
-    "us6000uc8p",
     "emsc_20261120_0000169",
     "ci41364111",
     "emsc_20261120_0000181",
@@ -785,17 +784,10 @@
     "emsc_20261130_0000026",
     "us6000uee1",
     "attpaoox",
-    "us6000uee5"
+    "us6000uee5",
+    "us6000ueea"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261128_0000274",
-      "mag": 4.0,
-      "place": "OFFSHORE GUATEMALA",
-      "latitude": 13.536,
-      "longitude": -90.681,
-      "epoch_ms": 1795889378000
-    },
     {
       "id": "us6000ue5a",
       "mag": 4.3,
@@ -1187,6 +1179,14 @@
       "latitude": 51.623,
       "longitude": 176.986,
       "epoch_ms": 1796008065000
+    },
+    {
+      "id": "us6000ueea",
+      "mag": 5.4,
+      "place": "284 km ESE of Attu Station, Alaska",
+      "latitude": 51.5397,
+      "longitude": 176.7658,
+      "epoch_ms": 1796008691468
     }
   ]
 }
