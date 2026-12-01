@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261123_0000135",
     "us6000ucy6",
     "us6000ucy7",
     "emsc_20261123_0000144",
@@ -791,17 +790,10 @@
     "us6000ues7",
     "emsc_20261201_0000120",
     "us6000uesn",
-    "emsc_20261201_0000124"
+    "emsc_20261201_0000124",
+    "emsc_20261201_0000138"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000059",
-      "mag": 4.7,
-      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
-      "latitude": 51.9398,
-      "longitude": 177.2183,
-      "epoch_ms": 1796013362768
-    },
     {
       "id": "emsc_20261130_0000066",
       "mag": 4.8,
@@ -1193,6 +1185,14 @@
       "latitude": 33.5389,
       "longitude": 46.8925,
       "epoch_ms": 1796118992730
+    },
+    {
+      "id": "emsc_20261201_0000138",
+      "mag": 4.0,
+      "place": "ANTIGUA AND BARBUDA REGION",
+      "latitude": 17.7,
+      "longitude": -61.669,
+      "epoch_ms": 1796121131000
     }
   ]
 }
