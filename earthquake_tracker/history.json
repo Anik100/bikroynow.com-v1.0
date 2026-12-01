@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261123_0000119",
     "emsc_20261123_0000121",
     "us6000ucxv",
     "emsc_20261123_0000126",
@@ -791,17 +790,10 @@
     "emsc_20261201_0000078",
     "emsc_20261201_0000077",
     "emsc_20261130_0000427",
-    "emsc_20261201_0000027"
+    "emsc_20261201_0000027",
+    "emsc_20261201_0000096"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026xriwbs",
-      "mag": 4.8,
-      "place": "297 km ESE of Attu Station, Alaska",
-      "latitude": 51.856,
-      "longitude": 177.237,
-      "epoch_ms": 1796010437496
-    },
     {
       "id": "aka2026xrjcov",
       "mag": 4.4,
@@ -1193,6 +1185,14 @@
       "latitude": 38.8381,
       "longitude": 56.5794,
       "epoch_ms": 1796096055543
+    },
+    {
+      "id": "emsc_20261201_0000096",
+      "mag": 4.9,
+      "place": "EAST TIMOR REGION",
+      "latitude": -9.1558,
+      "longitude": 125.3766,
+      "epoch_ms": 1796109649650
     }
   ]
 }
