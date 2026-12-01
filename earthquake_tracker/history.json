@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261124_0000041",
     "emsc_20261124_0000046",
     "emsc_20261124_0000070",
     "emsc_20261124_0000086",
@@ -791,17 +790,10 @@
     "aka2026xuivyr",
     "us6000uevw",
     "emsc_20261201_0000262",
-    "emsc_20261201_0000269"
+    "emsc_20261201_0000269",
+    "emsc_20261201_0000320"
   ],
   "recent_posted_events": [
-    {
-      "id": "attpaz4b",
-      "mag": 5.7,
-      "place": "292 km ESE of Attu Station, Alaska",
-      "latitude": 52.242,
-      "longitude": 177.386,
-      "epoch_ms": 1796021579000
-    },
     {
       "id": "aka2026xrplmk",
       "mag": 5.0,
@@ -1193,6 +1185,14 @@
       "latitude": 14.972,
       "longitude": -93.041,
       "epoch_ms": 1796153817000
+    },
+    {
+      "id": "emsc_20261201_0000320",
+      "mag": 4.1,
+      "place": "BANDA SEA",
+      "latitude": -6.8,
+      "longitude": 128.43,
+      "epoch_ms": 1796165810000
     }
   ]
 }
