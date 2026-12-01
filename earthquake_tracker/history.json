@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261123_0000136",
     "emsc_20261123_0000135",
     "us6000ucy6",
     "us6000ucy7",
@@ -791,17 +790,10 @@
     "emsc_20261201_0000099",
     "us6000ues7",
     "emsc_20261201_0000120",
-    "us6000uesn"
+    "us6000uesn",
+    "emsc_20261201_0000124"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000055",
-      "mag": 4.2,
-      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
-      "latitude": 51.762,
-      "longitude": 177.038,
-      "epoch_ms": 1796012721733
-    },
     {
       "id": "emsc_20261130_0000059",
       "mag": 4.7,
@@ -1193,6 +1185,14 @@
       "latitude": -23.5039,
       "longitude": 179.0002,
       "epoch_ms": 1796117207046
+    },
+    {
+      "id": "emsc_20261201_0000124",
+      "mag": 5.1,
+      "place": "IRAN-IRAQ BORDER REGION",
+      "latitude": 33.5389,
+      "longitude": 46.8925,
+      "epoch_ms": 1796118992730
     }
   ]
 }
