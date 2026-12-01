@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261124_0000028",
     "us6000ud3m",
     "emsc_20261124_0000031",
     "us6000ud41",
@@ -791,17 +790,10 @@
     "emsc_20261201_0000237",
     "us6000uevr",
     "emsc_20261201_0000255",
-    "pr2026335000"
+    "pr2026335000",
+    "aka2026xuivyr"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026xrodbj",
-      "mag": 4.8,
-      "place": "291 km ESE of Attu Station, Alaska",
-      "latitude": 51.951,
-      "longitude": 177.218,
-      "epoch_ms": 1796019901642
-    },
     {
       "id": "emsc_20261130_0000093",
       "mag": 4.1,
@@ -1193,6 +1185,14 @@
       "latitude": 18.9473,
       "longitude": -68.8018,
       "epoch_ms": 1796147923801
+    },
+    {
+      "id": "aka2026xuivyr",
+      "mag": 4.5,
+      "place": "59 km S of Adak, Alaska",
+      "latitude": 51.348,
+      "longitude": -176.521,
+      "epoch_ms": 1796150747366
     }
   ]
 }
