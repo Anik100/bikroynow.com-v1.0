@@ -291,7 +291,6 @@
     "122123169753450344_1836516680826608"
   ],
   "posted_ids": [
-    "us6000ucwd",
     "emsc_20261123_0000081",
     "emsc_20261123_0000082",
     "emsc_20261123_0000086",
@@ -790,17 +789,10 @@
     "aka2026xsxeag",
     "emsc_20261130_0000406",
     "emsc_20261201_0000009",
-    "emsc_20261201_0000011"
+    "emsc_20261201_0000011",
+    "us6000uepy"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026xricsz",
-      "mag": 5.0,
-      "place": "277 km ESE of Attu Station, Alaska",
-      "latitude": 51.845,
-      "longitude": 176.921,
-      "epoch_ms": 1796009082199
-    },
     {
       "id": "aka2026xrjakc",
       "mag": 4.6,
@@ -1192,6 +1184,14 @@
       "latitude": -18.93,
       "longitude": -69.17,
       "epoch_ms": 1796088719000
+    },
+    {
+      "id": "us6000uepy",
+      "mag": 4.6,
+      "place": "58 km NE of Cami\u00f1a, Chile",
+      "latitude": -18.9213,
+      "longitude": -69.0538,
+      "epoch_ms": 1796088718936
     }
   ]
 }
