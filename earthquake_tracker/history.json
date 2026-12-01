@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261123_0000208",
     "us6000ucz8",
     "emsc_20261123_0000225",
     "us6000ud18",
@@ -791,17 +790,10 @@
     "emsc_20261201_0000163",
     "us6000uetj",
     "emsc_20261201_0000166",
-    "emsc_20261201_0000203"
+    "emsc_20261201_0000203",
+    "aka2026xudhwo"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026xrlxje",
-      "mag": 5.5,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "latitude": 51.712,
-      "longitude": 177.33,
-      "epoch_ms": 1796015907321
-    },
     {
       "id": "attpauwe",
       "mag": 5.5,
@@ -1193,6 +1185,14 @@
       "latitude": 12.22,
       "longitude": 121.48,
       "epoch_ms": 1796136619000
+    },
+    {
+      "id": "aka2026xudhwo",
+      "mag": 5.1,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "latitude": 51.833,
+      "longitude": 177.407,
+      "epoch_ms": 1796140781229
     }
   ]
 }
