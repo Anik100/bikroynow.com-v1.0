@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261124_0000134",
     "us6000ud6h",
     "emsc_20261124_0000145",
     "emsc_20261124_0000146",
@@ -791,17 +790,10 @@
     "emsc_20261201_0000334",
     "aka2026xuueyh",
     "emsc_20261202_0000015",
-    "us6000uey8"
+    "us6000uey8",
+    "emsc_20261202_0000020"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000114",
-      "mag": 4.0,
-      "place": "SOUTH ISLAND OF NEW ZEALAND",
-      "latitude": -44.4152,
-      "longitude": 168.2437,
-      "epoch_ms": 1796024734950
-    },
     {
       "id": "aka2026xrqvtk",
       "mag": 5.0,
@@ -1193,6 +1185,14 @@
       "latitude": -16.1538,
       "longitude": -173.8326,
       "epoch_ms": 1796173583489
+    },
+    {
+      "id": "emsc_20261202_0000020",
+      "mag": 4.2,
+      "place": "OFF COAST OF CHIAPAS, MEXICO",
+      "latitude": 14.887,
+      "longitude": -94.489,
+      "epoch_ms": 1796174669000
     }
   ]
 }
