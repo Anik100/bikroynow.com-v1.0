@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "emsc_20261124_0000046",
     "emsc_20261124_0000070",
     "emsc_20261124_0000086",
     "emsc_20261124_0000090",
@@ -791,17 +790,10 @@
     "us6000uevw",
     "emsc_20261201_0000262",
     "emsc_20261201_0000269",
-    "emsc_20261201_0000320"
+    "emsc_20261201_0000320",
+    "emsc_20261202_0000004"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026xrplmk",
-      "mag": 5.0,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "latitude": 51.63,
-      "longitude": 177.142,
-      "epoch_ms": 1796022282829
-    },
     {
       "id": "emsc_20261130_0000109",
       "mag": 5.2,
@@ -1193,6 +1185,14 @@
       "latitude": -6.8,
       "longitude": 128.43,
       "epoch_ms": 1796165810000
+    },
+    {
+      "id": "emsc_20261202_0000004",
+      "mag": 4.0,
+      "place": "PANAMA-COSTA RICA BORDER REGION",
+      "latitude": 8.3551,
+      "longitude": -82.1745,
+      "epoch_ms": 1796170193000
     }
   ]
 }
