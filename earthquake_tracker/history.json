@@ -293,7 +293,6 @@
     "122104406259450344_1725633185338703"
   ],
   "posted_ids": [
-    "emsc_20261124_0000218",
     "emsc_20261124_0000241",
     "emsc_20261125_0000019",
     "emsc_20261125_0000118",
@@ -792,17 +791,10 @@
     "emsc_20261202_0000254",
     "emsc_20261202_0000253",
     "emsc_20261202_0000252",
-    "us6000uf4e"
+    "us6000uf4e",
+    "emsc_20261202_0000262"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000315",
-      "mag": 4.3,
-      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
-      "latitude": 51.536,
-      "longitude": 177.016,
-      "epoch_ms": 1796069298656
-    },
     {
       "id": "aka2026xsqcuj",
       "mag": 5.5,
@@ -1194,6 +1186,14 @@
       "latitude": -36.3091,
       "longitude": -97.6991,
       "epoch_ms": 1796230265060
+    },
+    {
+      "id": "emsc_20261202_0000262",
+      "mag": 5.4,
+      "place": "PANAMA-COLOMBIA BORDER REGION",
+      "latitude": 8.6918,
+      "longitude": -77.909,
+      "epoch_ms": 1796233518490
     }
   ]
 }
