@@ -293,7 +293,6 @@
     "122104406259450344_1725633185338703"
   ],
   "posted_ids": [
-    "us6000uddj",
     "emsc_20261125_0000075",
     "emsc_20261125_0000084",
     "emsc_20261125_0000091",
@@ -792,17 +791,10 @@
     "emsc_20261202_0000162",
     "emsc_20261202_0000172",
     "emsc_20261202_0000180",
-    "us6000uf1n"
+    "us6000uf1n",
+    "aka2026xvywrc"
   ],
   "recent_posted_events": [
-    {
-      "id": "nn00927657",
-      "mag": 4.8,
-      "place": "18 km SE of Silver Springs, Nevada",
-      "latitude": 39.2964,
-      "longitude": -119.07,
-      "epoch_ms": 1796061690621
-    },
     {
       "id": "emsc_20261130_0000271",
       "mag": 4.4,
@@ -1194,6 +1186,14 @@
       "latitude": -0.5996,
       "longitude": 99.9385,
       "epoch_ms": 1796217465560
+    },
+    {
+      "id": "aka2026xvywrc",
+      "mag": 4.6,
+      "place": "64 km N of Chickaloon, Alaska",
+      "latitude": 62.372,
+      "longitude": -148.31,
+      "epoch_ms": 1796226362004
     }
   ]
 }
