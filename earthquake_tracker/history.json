@@ -295,7 +295,6 @@
     "122124579243450344_2281998315678721"
   ],
   "posted_ids": [
-    "us6000udew",
     "emsc_20261125_0000184",
     "us6000udf2",
     "emsc_20261125_0000215",
@@ -794,17 +793,10 @@
     "emsc_20261202_0000319",
     "aka2026xwkyfz",
     "us6000uf6s",
-    "emsc_20261202_0000328"
+    "emsc_20261202_0000328",
+    "emsc_20261202_0000339"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261201_0000039",
-      "mag": 4.3,
-      "place": "TURKMENISTAN",
-      "latitude": 38.8381,
-      "longitude": 56.5794,
-      "epoch_ms": 1796096055543
-    },
     {
       "id": "emsc_20261201_0000096",
       "mag": 4.9,
@@ -1196,6 +1188,14 @@
       "latitude": 51.45,
       "longitude": -179.991,
       "epoch_ms": 1796248062371
+    },
+    {
+      "id": "emsc_20261202_0000339",
+      "mag": 4.2,
+      "place": "FLORES REGION, INDONESIA",
+      "latitude": -8.16,
+      "longitude": 120.85,
+      "epoch_ms": 1796251136000
     }
   ]
 }
