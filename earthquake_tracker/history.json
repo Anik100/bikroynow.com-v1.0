@@ -292,7 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "aka2026xhgksb",
     "emsc_20261124_0000243",
     "us6000ud9h",
     "emsc_20261124_0000246",
@@ -791,17 +790,10 @@
     "emsc_20261202_0000067",
     "emsc_20261202_0000074",
     "aka2026xvdqji",
-    "emsc_20261202_0000080"
+    "emsc_20261202_0000080",
+    "emsc_20261202_0000094"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000uei0",
-      "mag": 5.0,
-      "place": "275 km ESE of Attu Station, Alaska",
-      "latitude": 52.1757,
-      "longitude": 177.0991,
-      "epoch_ms": 1796043600599
-    },
     {
       "id": "pt26334002",
       "mag": 6.8,
@@ -1193,6 +1185,14 @@
       "latitude": 61.411,
       "longitude": -150.12,
       "epoch_ms": 1796188154531
+    },
+    {
+      "id": "emsc_20261202_0000094",
+      "mag": 5.2,
+      "place": "VANUATU",
+      "latitude": -18.6869,
+      "longitude": 169.2078,
+      "epoch_ms": 1796191364970
     }
   ]
 }
