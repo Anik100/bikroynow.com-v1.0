@@ -292,8 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "us6000ud9h",
-    "emsc_20261124_0000246",
     "emsc_20261124_0000291",
     "emsc_20261124_0000314",
     "emsc_20261124_0000315",
@@ -791,17 +789,11 @@
     "aka2026xvdqji",
     "emsc_20261202_0000080",
     "emsc_20261202_0000094",
-    "us6000uezw"
+    "us6000uezw",
+    "aka2026xvghiw",
+    "emsc_20261202_0000097"
   ],
   "recent_posted_events": [
-    {
-      "id": "pt26334002",
-      "mag": 6.8,
-      "place": "8 km SW of Juli\u00e1n Grajales, Mexico",
-      "latitude": 16.367,
-      "longitude": -93.758,
-      "epoch_ms": 1796045759000
-    },
     {
       "id": "emsc_20261130_0000197",
       "mag": 4.3,
@@ -1193,6 +1185,14 @@
       "latitude": -18.6869,
       "longitude": 169.2078,
       "epoch_ms": 1796191364970
+    },
+    {
+      "id": "emsc_20261202_0000097",
+      "mag": 5.0,
+      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
+      "latitude": 51.1649,
+      "longitude": 179.792,
+      "epoch_ms": 1796192919790
     }
   ]
 }
