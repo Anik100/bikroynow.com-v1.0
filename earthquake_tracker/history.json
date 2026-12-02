@@ -292,8 +292,6 @@
     "122124682473450344_1768799584202940"
   ],
   "posted_ids": [
-    "us6000udck",
-    "emsc_20261124_0000377",
     "emsc_20261125_0000002",
     "us6000udcy",
     "emsc_20261125_0000022",
@@ -791,17 +789,11 @@
     "emsc_20261202_0000135",
     "emsc_20261202_0000139",
     "us6000uf0v",
-    "emsc_20261202_0000145"
+    "emsc_20261202_0000145",
+    "emsc_20261202_0000152",
+    "us6000uf10"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000258",
-      "mag": 4.1,
-      "place": "NEAR N COAST OF PAPUA, INDONESIA",
-      "latitude": -1.82,
-      "longitude": 139.69,
-      "epoch_ms": 1796060033000
-    },
     {
       "id": "emsc_20261130_0000259",
       "mag": 5.0,
@@ -1193,6 +1185,14 @@
       "latitude": -13.59,
       "longitude": -74.93,
       "epoch_ms": 1796206638000
+    },
+    {
+      "id": "us6000uf10",
+      "mag": 4.4,
+      "place": "75 km SE of Iwaki, Japan",
+      "latitude": 36.6745,
+      "longitude": 141.5853,
+      "epoch_ms": 1796207425853
     }
   ]
 }
