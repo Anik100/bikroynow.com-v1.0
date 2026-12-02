@@ -293,9 +293,6 @@
     "122104406259450344_1725633185338703"
   ],
   "posted_ids": [
-    "us6000ude3",
-    "emsc_20261125_0000105",
-    "emsc_20261125_0000109",
     "emsc_20261125_0000112",
     "emsc_20261124_0000218",
     "emsc_20261124_0000241",
@@ -792,25 +789,12 @@
     "emsc_20261202_0000228",
     "emsc_20261202_0000229",
     "us6000uf3p",
-    "emsc_20261202_0000239"
+    "emsc_20261202_0000239",
+    "emsc_20261202_0000254",
+    "emsc_20261202_0000253",
+    "emsc_20261202_0000252"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261130_0000292",
-      "mag": 4.7,
-      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
-      "latitude": 51.6823,
-      "longitude": 176.7162,
-      "epoch_ms": 1796066258723
-    },
-    {
-      "id": "emsc_20261130_0000312",
-      "mag": 4.2,
-      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
-      "latitude": 51.721,
-      "longitude": 176.929,
-      "epoch_ms": 1796067560230
-    },
     {
       "id": "emsc_20261130_0000315",
       "mag": 4.3,
@@ -1194,6 +1178,22 @@
       "latitude": 2.8913,
       "longitude": 126.8411,
       "epoch_ms": 1796227178990
+    },
+    {
+      "id": "emsc_20261202_0000253",
+      "mag": 4.3,
+      "place": "OFF E. COAST OF N. ISLAND, N.Z.",
+      "latitude": -36.6632,
+      "longitude": 177.1592,
+      "epoch_ms": 1796230938773
+    },
+    {
+      "id": "emsc_20261202_0000252",
+      "mag": 5.0,
+      "place": "WEST CHILE RISE",
+      "latitude": -36.3091,
+      "longitude": -97.6991,
+      "epoch_ms": 1796230265060
     }
   ]
 }
