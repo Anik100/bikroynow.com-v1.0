@@ -299,7 +299,6 @@
     "122114840829450344_1053230594381446"
   ],
   "posted_ids": [
-    "emsc_20261125_0000295",
     "emsc_20261125_0000311",
     "us6000udhb",
     "emsc_20261125_0000337",
@@ -798,17 +797,10 @@
     "emsc_20261203_0000027",
     "us6000uf8t",
     "emsc_20261203_0000037",
-    "us6000uf8v"
+    "us6000uf8v",
+    "emsc_20261203_0000040"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261201_0000138",
-      "mag": 4.0,
-      "place": "ANTIGUA AND BARBUDA REGION",
-      "latitude": 17.7,
-      "longitude": -61.669,
-      "epoch_ms": 1796121131000
-    },
     {
       "id": "emsc_20261201_0000149",
       "mag": 4.0,
@@ -1200,6 +1192,14 @@
       "latitude": 17.592,
       "longitude": -62.93,
       "epoch_ms": 1796265683000
+    },
+    {
+      "id": "emsc_20261203_0000040",
+      "mag": 5.2,
+      "place": "SOUTHEAST OF EASTER ISLAND",
+      "latitude": -36.017,
+      "longitude": -102.9097,
+      "epoch_ms": 1796266626570
     }
   ]
 }
