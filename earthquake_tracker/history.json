@@ -301,7 +301,6 @@
     "122113907097450344_2283952032446461"
   ],
   "posted_ids": [
-    "emsc_20261126_0000065",
     "emsc_20261126_0000084",
     "emsc_20261126_0000086",
     "emsc_20261126_0000090",
@@ -800,17 +799,10 @@
     "aka2026xxljau",
     "us6000ufaf",
     "emsc_20261203_0000156",
-    "us6000ufaj"
+    "us6000ufaj",
+    "emsc_20261203_0000160"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000uevr",
-      "mag": 4.2,
-      "place": "26 km E of Miches, Dominican Republic",
-      "latitude": 18.9473,
-      "longitude": -68.8018,
-      "epoch_ms": 1796147923801
-    },
     {
       "id": "aka2026xuivyr",
       "mag": 4.5,
@@ -1202,6 +1194,14 @@
       "latitude": -8.4699,
       "longitude": 121.3997,
       "epoch_ms": 1796297533490
+    },
+    {
+      "id": "emsc_20261203_0000160",
+      "mag": 5.7,
+      "place": "CENTRAL TURKEY",
+      "latitude": 40.9812,
+      "longitude": 34.4103,
+      "epoch_ms": 1796299301840
     }
   ]
 }
