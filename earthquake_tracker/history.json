@@ -301,8 +301,6 @@
     "122113907097450344_2283952032446461"
   ],
   "posted_ids": [
-    "emsc_20261125_0000381",
-    "emsc_20261126_0000034",
     "emsc_20261125_0000425",
     "emsc_20261126_0000039",
     "us6000udjx",
@@ -800,17 +798,11 @@
     "emsc_20261202_0000378",
     "emsc_20261203_0000110",
     "us6000ufa2",
-    "emsc_20261203_0000119"
+    "emsc_20261203_0000119",
+    "emsc_20261203_0000125",
+    "us6000ufa4"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261201_0000203",
-      "mag": 4.1,
-      "place": "MINDORO, PHILIPPINES",
-      "latitude": 12.22,
-      "longitude": 121.48,
-      "epoch_ms": 1796136619000
-    },
     {
       "id": "aka2026xudhwo",
       "mag": 5.1,
@@ -1202,6 +1194,14 @@
       "latitude": 14.496,
       "longitude": -92.848,
       "epoch_ms": 1796287105000
+    },
+    {
+      "id": "us6000ufa4",
+      "mag": 4.8,
+      "place": "147 km WSW of Puerto Madero, Mexico",
+      "latitude": 14.1947,
+      "longitude": -93.6753,
+      "epoch_ms": 1796290872195
     }
   ]
 }
