@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000udua",
     "emsc_20261127_0000086",
     "emsc_20261127_0000103",
     "emsc_20261127_0000159",
@@ -803,17 +802,10 @@
     "us6000ufl5",
     "emsc_20261204_0000105",
     "emsc_20261204_0000120",
-    "emsc_20261204_0000123"
+    "emsc_20261204_0000123",
+    "emsc_20261204_0000142"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261202_0000180",
-      "mag": 5.5,
-      "place": "SOUTHERN SUMATRA, INDONESIA",
-      "latitude": -0.5996,
-      "longitude": 99.9385,
-      "epoch_ms": 1796217465560
-    },
     {
       "id": "aka2026xvywrc",
       "mag": 4.6,
@@ -1205,6 +1197,14 @@
       "latitude": -20.2,
       "longitude": -70.89,
       "epoch_ms": 1796379597000
+    },
+    {
+      "id": "emsc_20261204_0000142",
+      "mag": 5.1,
+      "place": "WEST OF MACQUARIE ISLAND",
+      "latitude": -54.2123,
+      "longitude": 144.0112,
+      "epoch_ms": 1796382427348
     }
   ]
 }
