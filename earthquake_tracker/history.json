@@ -302,7 +302,6 @@
     "122124579243450344_1678305800306498"
   ],
   "posted_ids": [
-    "emsc_20261126_0000317",
     "emsc_20261126_0000327",
     "emsc_20261126_0000347",
     "us6000udry",
@@ -801,17 +800,10 @@
     "emsc_20261204_0000008",
     "us6000ufiu",
     "emsc_20261204_0000007",
-    "us6000ufin"
+    "us6000ufin",
+    "emsc_20261204_0000017"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026xvdqji",
-      "mag": 5.1,
-      "place": "9 km NW of Point MacKenzie, Alaska",
-      "latitude": 61.411,
-      "longitude": -150.12,
-      "epoch_ms": 1796188154531
-    },
     {
       "id": "emsc_20261202_0000094",
       "mag": 5.2,
@@ -1203,6 +1195,14 @@
       "latitude": 15.2264,
       "longitude": -92.5331,
       "epoch_ms": 1796348154672
+    },
+    {
+      "id": "emsc_20261204_0000017",
+      "mag": 4.0,
+      "place": "ANTOFAGASTA, CHILE",
+      "latitude": -21.26,
+      "longitude": -68.58,
+      "epoch_ms": 1796351584000
     }
   ]
 }
