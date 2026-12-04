@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261127_0000363",
-    "emsc_20261127_0000379",
     "emsc_20261127_0000384",
     "emsc_20261128_0000009",
     "us6000ue12",
@@ -803,17 +801,11 @@
     "emsc_20261204_0000268",
     "emsc_20261204_0000287",
     "emsc_20261204_0000305",
-    "us6000ufsm"
+    "us6000ufsm",
+    "emsc_20261204_0000321",
+    "aka2026yahchd"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261202_0000286",
-      "mag": 4.0,
-      "place": "VERACRUZ, MEXICO",
-      "latitude": 17.449,
-      "longitude": -94.961,
-      "epoch_ms": 1796237784000
-    },
     {
       "id": "us6000uf5f",
       "mag": 5.1,
@@ -1205,6 +1197,14 @@
       "latitude": -21.9251,
       "longitude": -179.5892,
       "epoch_ms": 1796422557478
+    },
+    {
+      "id": "aka2026yahchd",
+      "mag": 4.2,
+      "place": "39 km SSW of Covenant Life, Alaska",
+      "latitude": 59.086,
+      "longitude": -136.262,
+      "epoch_ms": 1796428248974
     }
   ]
 }
