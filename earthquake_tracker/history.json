@@ -302,7 +302,6 @@
     "122124579243450344_1678305800306498"
   ],
   "posted_ids": [
-    "emsc_20261127_0000004",
     "us6000udt9",
     "emsc_20261126_0000432",
     "us6000udtu",
@@ -801,17 +800,10 @@
     "emsc_20261204_0000025",
     "emsc_20261204_0000030",
     "emsc_20261204_0000031",
-    "us6000ufjc"
+    "us6000ufjc",
+    "emsc_20261204_0000061"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261202_0000097",
-      "mag": 5.0,
-      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
-      "latitude": 51.1649,
-      "longitude": 179.792,
-      "epoch_ms": 1796192919790
-    },
     {
       "id": "emsc_20261202_0000117",
       "mag": 4.2,
@@ -1203,6 +1195,14 @@
       "latitude": 52.7821,
       "longitude": -166.6302,
       "epoch_ms": 1796354601690
+    },
+    {
+      "id": "emsc_20261204_0000061",
+      "mag": 4.0,
+      "place": "CENTRAL TURKEY",
+      "latitude": 36.0457,
+      "longitude": 35.8812,
+      "epoch_ms": 1796364232000
     }
   ]
 }
