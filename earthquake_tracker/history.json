@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261128_0000019",
     "emsc_20261128_0000021",
     "us6000ue1b",
     "us6000ue1a",
@@ -803,17 +802,10 @@
     "aka2026yahchd",
     "emsc_20261205_0000004",
     "emsc_20261205_0000044",
-    "us6000ufui"
+    "us6000ufui",
+    "emsc_20261205_0000056"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261202_0000304",
-      "mag": 4.0,
-      "place": "FLORES REGION, INDONESIA",
-      "latitude": -8.41,
-      "longitude": 121.25,
-      "epoch_ms": 1796240687000
-    },
     {
       "id": "emsc_20261202_0000310",
       "mag": 5.2,
@@ -1205,6 +1197,14 @@
       "latitude": 11.5358,
       "longitude": -85.8887,
       "epoch_ms": 1796430034000
+    },
+    {
+      "id": "emsc_20261205_0000056",
+      "mag": 4.4,
+      "place": "CATANDUANES, PHILIPPINES",
+      "latitude": 13.33,
+      "longitude": 124.86,
+      "epoch_ms": 1796443217000
     }
   ]
 }
