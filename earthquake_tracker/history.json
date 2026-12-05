@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000ue1k",
-    "emsc_20261128_0000065",
     "us6000ue1p",
     "emsc_20261128_0000109",
     "aka2026xnvqjt",
@@ -803,17 +801,11 @@
     "emsc_20261205_0000077",
     "us6000ufvn",
     "emsc_20261205_0000091",
-    "emsc_20261205_0000098"
+    "emsc_20261205_0000098",
+    "emsc_20261205_0000102",
+    "us6000ufw1"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261202_0000339",
-      "mag": 4.2,
-      "place": "FLORES REGION, INDONESIA",
-      "latitude": -8.16,
-      "longitude": 120.85,
-      "epoch_ms": 1796251136000
-    },
     {
       "id": "us6000uf8m",
       "mag": 4.4,
@@ -1205,6 +1197,14 @@
       "latitude": -32.96,
       "longitude": -72.13,
       "epoch_ms": 1796454855000
+    },
+    {
+      "id": "us6000ufw1",
+      "mag": 4.5,
+      "place": "131 km S of Severo-Kuril\u2019sk, Russia",
+      "latitude": 49.4939,
+      "longitude": 156.1021,
+      "epoch_ms": 1796454756496
     }
   ]
 }
