@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261128_0000054",
     "us6000ue1k",
     "emsc_20261128_0000065",
     "us6000ue1p",
@@ -803,17 +802,10 @@
     "us6000ufuz",
     "emsc_20261205_0000077",
     "us6000ufvn",
-    "emsc_20261205_0000091"
+    "emsc_20261205_0000091",
+    "emsc_20261205_0000098"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026xwkyfz",
-      "mag": 5.4,
-      "place": "237 km WSW of Adak, Alaska",
-      "latitude": 51.45,
-      "longitude": -179.991,
-      "epoch_ms": 1796248062371
-    },
     {
       "id": "emsc_20261202_0000339",
       "mag": 4.2,
@@ -1205,6 +1197,14 @@
       "latitude": -56.1283,
       "longitude": -124.2773,
       "epoch_ms": 1796449775649
+    },
+    {
+      "id": "emsc_20261205_0000098",
+      "mag": 4.1,
+      "place": "OFFSHORE VALPARAISO, CHILE",
+      "latitude": -32.96,
+      "longitude": -72.13,
+      "epoch_ms": 1796454855000
     }
   ]
 }
