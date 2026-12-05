@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000ue32",
     "emsc_20261128_0000152",
     "emsc_20261128_0000161",
     "us6000ue3f",
@@ -803,17 +802,10 @@
     "us6000ufwp",
     "emsc_20261205_0000142",
     "emsc_20261205_0000144",
-    "us6000ufwu"
+    "us6000ufwu",
+    "emsc_20261205_0000156"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261203_0000110",
-      "mag": 4.0,
-      "place": "OFFSHORE CHIAPAS, MEXICO",
-      "latitude": 14.496,
-      "longitude": -92.848,
-      "epoch_ms": 1796287105000
-    },
     {
       "id": "us6000ufa4",
       "mag": 4.8,
@@ -1205,6 +1197,14 @@
       "latitude": 15.863,
       "longitude": -94.8575,
       "epoch_ms": 1796467251235
+    },
+    {
+      "id": "emsc_20261205_0000156",
+      "mag": 4.3,
+      "place": "CHIAPAS, MEXICO",
+      "latitude": 17.528,
+      "longitude": -93.211,
+      "epoch_ms": 1796471070000
     }
   ]
 }
