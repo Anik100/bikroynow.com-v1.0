@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261127_0000384",
     "emsc_20261128_0000009",
     "us6000ue12",
     "emsc_20261128_0000019",
@@ -803,17 +802,10 @@
     "emsc_20261204_0000305",
     "us6000ufsm",
     "emsc_20261204_0000321",
-    "aka2026yahchd"
+    "aka2026yahchd",
+    "emsc_20261205_0000004"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000uf5f",
-      "mag": 5.1,
-      "place": "166 km SSW of \u2018Ohonua, Tonga",
-      "latitude": -22.7181,
-      "longitude": -175.6087,
-      "epoch_ms": 1796238344330
-    },
     {
       "id": "emsc_20261202_0000304",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": 59.086,
       "longitude": -136.262,
       "epoch_ms": 1796428248974
+    },
+    {
+      "id": "emsc_20261205_0000004",
+      "mag": 4.1,
+      "place": "NICARAGUA",
+      "latitude": 11.5358,
+      "longitude": -85.8887,
+      "epoch_ms": 1796430034000
     }
   ]
 }
