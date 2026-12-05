@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261128_0000152",
     "emsc_20261128_0000161",
     "us6000ue3f",
     "emsc_20261128_0000175",
@@ -803,17 +802,10 @@
     "emsc_20261205_0000142",
     "emsc_20261205_0000144",
     "us6000ufwu",
-    "emsc_20261205_0000156"
+    "emsc_20261205_0000156",
+    "emsc_20261205_0000169"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ufa4",
-      "mag": 4.8,
-      "place": "147 km WSW of Puerto Madero, Mexico",
-      "latitude": 14.1947,
-      "longitude": -93.6753,
-      "epoch_ms": 1796290872195
-    },
     {
       "id": "attpgujp",
       "mag": 5.6,
@@ -1205,6 +1197,14 @@
       "latitude": 17.528,
       "longitude": -93.211,
       "epoch_ms": 1796471070000
+    },
+    {
+      "id": "emsc_20261205_0000169",
+      "mag": 4.6,
+      "place": "ANTOFAGASTA, CHILE",
+      "latitude": -21.605,
+      "longitude": -70.0729,
+      "epoch_ms": 1796474815631
     }
   ]
 }
