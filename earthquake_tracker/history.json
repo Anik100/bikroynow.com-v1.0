@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261128_0000248",
     "us6000ue4w",
     "ci41581136",
     "emsc_20261128_0000255",
@@ -803,17 +802,10 @@
     "emsc_20261205_0000192",
     "us6000ufxa",
     "emsc_20261205_0000234",
-    "emsc_20261205_0000238"
+    "emsc_20261205_0000238",
+    "us6000ufys"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261203_0000160",
-      "mag": 5.7,
-      "place": "CENTRAL TURKEY",
-      "latitude": 40.9812,
-      "longitude": 34.4103,
-      "epoch_ms": 1796299301840
-    },
     {
       "id": "emsc_20261203_0000161",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": 50.8727,
       "longitude": 157.6904,
       "epoch_ms": 1796478960099
+    },
+    {
+      "id": "us6000ufys",
+      "mag": 4.3,
+      "place": "19 km W of Ashk\u0101sham, Afghanistan",
+      "latitude": 36.6771,
+      "longitude": 71.317,
+      "epoch_ms": 1796495984382
     }
   ]
 }
