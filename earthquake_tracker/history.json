@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000ue3f",
     "emsc_20261128_0000175",
     "us6000ue3p",
     "emsc_20261128_0000191",
@@ -803,17 +802,10 @@
     "us6000ufwu",
     "emsc_20261205_0000156",
     "emsc_20261205_0000169",
-    "us6000ufx5"
+    "us6000ufx5",
+    "emsc_20261205_0000172"
   ],
   "recent_posted_events": [
-    {
-      "id": "attpgujp",
-      "mag": 5.6,
-      "place": "275 km WSW of Adak, Alaska",
-      "latitude": 51.115,
-      "longitude": 179.591,
-      "epoch_ms": 1796295589000
-    },
     {
       "id": "emsc_20261203_0000156",
       "mag": 5.4,
@@ -1205,6 +1197,14 @@
       "latitude": -21.605,
       "longitude": -70.0729,
       "epoch_ms": 1796474815631
+    },
+    {
+      "id": "emsc_20261205_0000172",
+      "mag": 4.2,
+      "place": "KEPULAUAN TALAUD, INDONESIA",
+      "latitude": 3.56,
+      "longitude": 126.6,
+      "epoch_ms": 1796475988000
     }
   ]
 }
