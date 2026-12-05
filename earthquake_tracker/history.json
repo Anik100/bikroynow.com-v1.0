@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000ue1p",
-    "emsc_20261128_0000109",
     "aka2026xnvqjt",
     "emsc_20261128_0000110",
     "emsc_20261128_0000112",
@@ -803,25 +801,11 @@
     "emsc_20261205_0000091",
     "emsc_20261205_0000098",
     "emsc_20261205_0000102",
-    "us6000ufw1"
+    "us6000ufw1",
+    "emsc_20261205_0000124",
+    "emsc_20261205_0000125"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000uf8m",
-      "mag": 4.4,
-      "place": "25 km W of Puerto Madero, Mexico",
-      "latitude": 14.708,
-      "longitude": -92.6549,
-      "epoch_ms": 1796259748334
-    },
-    {
-      "id": "emsc_20261203_0000012",
-      "mag": 4.1,
-      "place": "OFFSHORE CHIAPAS, MEXICO",
-      "latitude": 15.024,
-      "longitude": -93.011,
-      "epoch_ms": 1796260584000
-    },
     {
       "id": "us6000uf8t",
       "mag": 4.9,
@@ -1205,6 +1189,22 @@
       "latitude": 49.4939,
       "longitude": 156.1021,
       "epoch_ms": 1796454756496
+    },
+    {
+      "id": "emsc_20261205_0000124",
+      "mag": 4.0,
+      "place": "EASTERN XIZANG",
+      "latitude": 29.423,
+      "longitude": 92.333,
+      "epoch_ms": 1796459921000
+    },
+    {
+      "id": "emsc_20261205_0000125",
+      "mag": 4.4,
+      "place": "PANAMA",
+      "latitude": 8.1021,
+      "longitude": -80.9278,
+      "epoch_ms": 1796461036000
     }
   ]
 }
