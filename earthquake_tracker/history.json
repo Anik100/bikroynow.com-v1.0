@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000ue1h",
     "emsc_20261128_0000052",
     "emsc_20261128_0000054",
     "us6000ue1k",
@@ -803,17 +802,10 @@
     "emsc_20261205_0000062",
     "emsc_20261205_0000068",
     "us6000ufuz",
-    "emsc_20261205_0000077"
+    "emsc_20261205_0000077",
+    "us6000ufvn"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261202_0000319",
-      "mag": 4.0,
-      "place": "PANAMA",
-      "latitude": 7.6209,
-      "longitude": -81.476,
-      "epoch_ms": 1796245475000
-    },
     {
       "id": "aka2026xwkyfz",
       "mag": 5.4,
@@ -1205,6 +1197,14 @@
       "latitude": -20.1677,
       "longitude": -173.7192,
       "epoch_ms": 1796444142745
+    },
+    {
+      "id": "us6000ufvn",
+      "mag": 6.1,
+      "place": "southern East Pacific Rise",
+      "latitude": -56.1283,
+      "longitude": -124.2773,
+      "epoch_ms": 1796449775649
     }
   ]
 }
