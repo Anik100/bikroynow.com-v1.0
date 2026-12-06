@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000ueaf",
-    "emsc_20261129_0000151",
     "us6000ueb2",
     "emsc_20261129_0000173",
     "emsc_20261129_0000178",
@@ -803,17 +801,11 @@
     "emsc_20261206_0000254",
     "us6000ug5g",
     "us6000ug59",
-    "emsc_20261206_0000274"
+    "emsc_20261206_0000274",
+    "emsc_20261206_0000297",
+    "us6000ug6n"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026yahchd",
-      "mag": 4.2,
-      "place": "39 km SSW of Covenant Life, Alaska",
-      "latitude": 59.086,
-      "longitude": -136.262,
-      "epoch_ms": 1796428248974
-    },
     {
       "id": "emsc_20261205_0000004",
       "mag": 4.1,
@@ -1205,6 +1197,14 @@
       "latitude": 52.2657,
       "longitude": 158.6338,
       "epoch_ms": 1796586608038
+    },
+    {
+      "id": "us6000ug6n",
+      "mag": 4.2,
+      "place": "81 km ENE of Tonopah, Nevada",
+      "latitude": 38.462,
+      "longitude": -116.44,
+      "epoch_ms": 1796599847558
     }
   ]
 }
