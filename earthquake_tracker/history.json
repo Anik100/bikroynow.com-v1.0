@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261128_0000312",
     "emsc_20261128_0000321",
     "us6000ue6n",
     "emsc_20261128_0000322",
@@ -803,17 +802,10 @@
     "emsc_20261205_0000305",
     "emsc_20261205_0000308",
     "emsc_20261205_0000127",
-    "emsc_20261206_0000009"
+    "emsc_20261206_0000009",
+    "aka2026ychaxe"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261203_0000352",
-      "mag": 4.0,
-      "place": "OFFSHORE COQUIMBO, CHILE",
-      "latitude": -29.53,
-      "longitude": -71.57,
-      "epoch_ms": 1796336015000
-    },
     {
       "id": "us6000ufh6",
       "mag": 4.3,
@@ -1205,6 +1197,14 @@
       "latitude": 17.846,
       "longitude": -97.025,
       "epoch_ms": 1796517904000
+    },
+    {
+      "id": "aka2026ychaxe",
+      "mag": 4.3,
+      "place": "32 km S of Circle, Alaska",
+      "latitude": 65.542,
+      "longitude": -143.953,
+      "epoch_ms": 1796521711676
     }
   ]
 }
