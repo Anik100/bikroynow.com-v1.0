@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261129_0000055",
     "emsc_20261129_0000057",
     "emsc_20261129_0000058",
     "us6000ue96",
@@ -803,17 +802,10 @@
     "emsc_20261206_0000150",
     "us6000ug3i",
     "emsc_20261206_0000151",
-    "us6000ug3n"
+    "us6000ug3n",
+    "emsc_20261206_0000156"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261204_0000120",
-      "mag": 4.3,
-      "place": "SOUTHERN SUMATRA, INDONESIA",
-      "latitude": -4.34,
-      "longitude": 101.98,
-      "epoch_ms": 1796378879000
-    },
     {
       "id": "emsc_20261204_0000123",
       "mag": 4.1,
@@ -1205,6 +1197,14 @@
       "latitude": -22.0207,
       "longitude": 170.2432,
       "epoch_ms": 1796561258883
+    },
+    {
+      "id": "emsc_20261206_0000156",
+      "mag": 4.1,
+      "place": "OFFSHORE TARAPACA, CHILE",
+      "latitude": -20.85,
+      "longitude": -70.4,
+      "epoch_ms": 1796562445000
     }
   ]
 }
