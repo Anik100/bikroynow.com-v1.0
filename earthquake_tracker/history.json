@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261128_0000358",
-    "emsc_20261129_0000004",
     "emsc_20261129_0000113",
     "emsc_20261129_0000115",
     "us6000ueaf",
@@ -803,17 +801,11 @@
     "us6000ug4w",
     "emsc_20261206_0000227",
     "emsc_20261206_0000243",
-    "emsc_20261206_0000246"
+    "emsc_20261206_0000246",
+    "emsc_20261206_0000254",
+    "us6000ug5g"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ufsm",
-      "mag": 6.4,
-      "place": "Fiji region",
-      "latitude": -21.9251,
-      "longitude": -179.5892,
-      "epoch_ms": 1796422557478
-    },
     {
       "id": "aka2026yahchd",
       "mag": 4.2,
@@ -1205,6 +1197,14 @@
       "latitude": 28.016,
       "longitude": 92.604,
       "epoch_ms": 1796585571000
+    },
+    {
+      "id": "us6000ug5g",
+      "mag": 4.8,
+      "place": "75 km SSE of Vilyuchinsk, Russia",
+      "latitude": 52.2657,
+      "longitude": 158.6338,
+      "epoch_ms": 1796586608038
     }
   ]
 }
