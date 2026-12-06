@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "ci41581512",
-    "emsc_20261128_0000306",
     "us6000ue69",
     "emsc_20261128_0000310",
     "aka2026xovkoe",
@@ -803,25 +801,11 @@
     "emsc_20261205_0000277",
     "emsc_20261205_0000286",
     "emsc_20261205_0000287",
-    "emsc_20261205_0000297"
+    "emsc_20261205_0000297",
+    "emsc_20261205_0000307",
+    "emsc_20261205_0000305"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261203_0000276",
-      "mag": 5.3,
-      "place": "PANAMA",
-      "latitude": 7.4723,
-      "longitude": -80.5324,
-      "epoch_ms": 1796319773070
-    },
-    {
-      "id": "emsc_20261203_0000292",
-      "mag": 4.0,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 13.747,
-      "longitude": -92.712,
-      "epoch_ms": 1796323835000
-    },
     {
       "id": "ci41584824",
       "mag": 4.0,
@@ -1205,6 +1189,22 @@
       "latitude": 26.241,
       "longitude": 96.043,
       "epoch_ms": 1796511302000
+    },
+    {
+      "id": "emsc_20261205_0000307",
+      "mag": 4.3,
+      "place": "PANAMA",
+      "latitude": 7.7223,
+      "longitude": -81.8392,
+      "epoch_ms": 1796514760000
+    },
+    {
+      "id": "emsc_20261205_0000305",
+      "mag": 4.3,
+      "place": "CHHATTISGARH, INDIA",
+      "latitude": 21.9959,
+      "longitude": 81.3092,
+      "epoch_ms": 1796514741000
     }
   ]
 }
