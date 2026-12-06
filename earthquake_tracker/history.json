@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "ci41582168",
     "emsc_20261129_0000055",
     "emsc_20261129_0000057",
     "emsc_20261129_0000058",
@@ -803,17 +802,10 @@
     "us6000ug3j",
     "emsc_20261206_0000150",
     "us6000ug3i",
-    "emsc_20261206_0000151"
+    "emsc_20261206_0000151",
+    "us6000ug3n"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261204_0000105",
-      "mag": 4.0,
-      "place": "NEAR EAST COAST OF HONSHU, JAPAN",
-      "latitude": 37.5,
-      "longitude": 141.9,
-      "epoch_ms": 1796376750000
-    },
     {
       "id": "emsc_20261204_0000120",
       "mag": 4.3,
@@ -1205,6 +1197,14 @@
       "latitude": 1.51,
       "longitude": 124.34,
       "epoch_ms": 1796560938000
+    },
+    {
+      "id": "us6000ug3n",
+      "mag": 5.2,
+      "place": "249 km ESE of Tadine, New Caledonia",
+      "latitude": -22.0207,
+      "longitude": 170.2432,
+      "epoch_ms": 1796561258883
     }
   ]
 }
