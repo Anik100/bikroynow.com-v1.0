@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000036",
     "emsc_20261130_0000037",
     "us6000ueee",
     "us6000uee7",
@@ -803,17 +802,10 @@
     "us6000ug9i",
     "emsc_20261207_0000152",
     "emsc_20261207_0000154",
-    "us6000ug9m"
+    "us6000ug9m",
+    "emsc_20261207_0000174"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261205_0000268",
-      "mag": 4.1,
-      "place": "RYUKYU ISLANDS, JAPAN",
-      "latitude": 29.4,
-      "longitude": 129.9,
-      "epoch_ms": 1796502510000
-    },
     {
       "id": "emsc_20261205_0000277",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": -25.817,
       "longitude": -69.213,
       "epoch_ms": 1796649133300
+    },
+    {
+      "id": "emsc_20261207_0000174",
+      "mag": 4.3,
+      "place": "TURKEY-IRAN BORDER REGION",
+      "latitude": 38.7115,
+      "longitude": 44.8322,
+      "epoch_ms": 1796653472000
     }
   ]
 }
