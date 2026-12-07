@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xrhsko",
     "emsc_20261130_0000031",
     "emsc_20261130_0000034",
     "emsc_20261130_0000036",
@@ -803,17 +802,10 @@
     "emsc_20261207_0000146",
     "us6000ug9g",
     "emsc_20261207_0000148",
-    "us6000ug9i"
+    "us6000ug9i",
+    "emsc_20261207_0000152"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ufz5",
-      "mag": 4.8,
-      "place": "south of the Kermadec Islands",
-      "latitude": -32.3153,
-      "longitude": -178.2411,
-      "epoch_ms": 1796498557150
-    },
     {
       "id": "emsc_20261205_0000268",
       "mag": 4.1,
@@ -1205,6 +1197,14 @@
       "latitude": 7.0431,
       "longitude": 126.4695,
       "epoch_ms": 1796646151600
+    },
+    {
+      "id": "emsc_20261207_0000152",
+      "mag": 5.0,
+      "place": "ATACAMA, CHILE",
+      "latitude": -25.817,
+      "longitude": -69.213,
+      "epoch_ms": 1796649133300
     }
   ]
 }
