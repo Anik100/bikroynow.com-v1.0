@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000uee5",
-    "us6000ueea",
     "aka2026xrhsko",
     "emsc_20261130_0000031",
     "emsc_20261130_0000034",
@@ -803,17 +801,11 @@
     "emsc_20261207_0000135",
     "emsc_20261207_0000145",
     "emsc_20261207_0000146",
-    "us6000ug9g"
+    "us6000ug9g",
+    "emsc_20261207_0000148",
+    "us6000ug9i"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ufys",
-      "mag": 4.3,
-      "place": "19 km W of Ashk\u0101sham, Afghanistan",
-      "latitude": 36.6771,
-      "longitude": 71.317,
-      "epoch_ms": 1796495984382
-    },
     {
       "id": "us6000ufz5",
       "mag": 4.8,
@@ -1205,6 +1197,14 @@
       "latitude": -5.6296,
       "longitude": 146.5922,
       "epoch_ms": 1796645649363
+    },
+    {
+      "id": "us6000ug9i",
+      "mag": 4.6,
+      "place": "2 km ESE of Tarragona, Philippines",
+      "latitude": 7.0431,
+      "longitude": 126.4695,
+      "epoch_ms": 1796646151600
     }
   ]
 }
