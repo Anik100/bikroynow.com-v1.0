@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261129_0000204",
     "us6000uebr",
     "emsc_20261129_0000205",
     "emsc_20261129_0000209",
@@ -803,17 +802,10 @@
     "emsc_20261206_0000304",
     "emsc_20261206_0000307",
     "emsc_20261207_0000019",
-    "us6000ug75"
+    "us6000ug75",
+    "emsc_20261207_0000021"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ufuz",
-      "mag": 4.9,
-      "place": "77 km ESE of Pangai, Tonga",
-      "latitude": -20.1677,
-      "longitude": -173.7192,
-      "epoch_ms": 1796444142745
-    },
     {
       "id": "us6000ufvn",
       "mag": 6.1,
@@ -1205,6 +1197,14 @@
       "latitude": 15.697,
       "longitude": -91.8821,
       "epoch_ms": 1796605725021
+    },
+    {
+      "id": "emsc_20261207_0000021",
+      "mag": 4.3,
+      "place": "NEAR COAST OF NICARAGUA",
+      "latitude": 11.8784,
+      "longitude": -87.6282,
+      "epoch_ms": 1796605798000
     }
   ]
 }
