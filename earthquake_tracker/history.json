@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000ued7",
     "emsc_20261130_0000006",
     "emsc_20261130_0000014",
     "emsc_20261130_0000017",
@@ -803,17 +802,10 @@
     "emsc_20261207_0000116",
     "us6000ug8w",
     "emsc_20261207_0000118",
-    "us6000ug8x"
+    "us6000ug8x",
+    "emsc_20261207_0000125"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261205_0000144",
-      "mag": 5.4,
-      "place": "OFFSHORE OAXACA, MEXICO",
-      "latitude": 15.897,
-      "longitude": -94.8494,
-      "epoch_ms": 1796467249170
-    },
     {
       "id": "us6000ufwu",
       "mag": 4.7,
@@ -1205,6 +1197,14 @@
       "latitude": 55.4282,
       "longitude": 159.8323,
       "epoch_ms": 1796636936307
+    },
+    {
+      "id": "emsc_20261207_0000125",
+      "mag": 4.3,
+      "place": "GULF OF CALIFORNIA",
+      "latitude": 31.396,
+      "longitude": -114.257,
+      "epoch_ms": 1796638435000
     }
   ]
 }
