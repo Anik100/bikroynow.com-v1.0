@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000uee7",
     "aka2026xricsz",
     "aka2026xrigaf",
     "aka2026xrjakc",
@@ -803,17 +802,10 @@
     "us6000ug9m",
     "emsc_20261207_0000174",
     "emsc_20261207_0000179",
-    "us6000ugd1"
+    "us6000ugd1",
+    "emsc_20261207_0000181"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261205_0000277",
-      "mag": 4.0,
-      "place": "ANTOFAGASTA, CHILE",
-      "latitude": -21.95,
-      "longitude": -68.65,
-      "epoch_ms": 1796505897000
-    },
     {
       "id": "emsc_20261205_0000286",
       "mag": 4.2,
@@ -1205,6 +1197,14 @@
       "latitude": 38.7115,
       "longitude": 44.8322,
       "epoch_ms": 1796653472000
+    },
+    {
+      "id": "emsc_20261207_0000181",
+      "mag": 4.3,
+      "place": "FLORES REGION, INDONESIA",
+      "latitude": -8.29,
+      "longitude": 120.64,
+      "epoch_ms": 1796655075000
     }
   ]
 }
