@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000uee1",
-    "attpaoox",
     "us6000uee5",
     "us6000ueea",
     "aka2026xrhsko",
@@ -803,17 +801,11 @@
     "emsc_20261207_0000134",
     "us6000ug9d",
     "emsc_20261207_0000135",
-    "emsc_20261207_0000145"
+    "emsc_20261207_0000145",
+    "emsc_20261207_0000146",
+    "us6000ug9g"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261205_0000192",
-      "mag": 4.9,
-      "place": "KURIL ISLANDS",
-      "latitude": 50.8727,
-      "longitude": 157.6904,
-      "epoch_ms": 1796478960099
-    },
     {
       "id": "us6000ufys",
       "mag": 4.3,
@@ -1205,6 +1197,14 @@
       "latitude": -6.51,
       "longitude": 128.5,
       "epoch_ms": 1796646153000
+    },
+    {
+      "id": "us6000ug9g",
+      "mag": 4.8,
+      "place": "100 km ESE of Madang, Papua New Guinea",
+      "latitude": -5.6296,
+      "longitude": 146.5922,
+      "epoch_ms": 1796645649363
     }
   ]
 }
