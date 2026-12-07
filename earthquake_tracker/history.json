@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xricsz",
     "aka2026xrigaf",
     "aka2026xrjakc",
     "aka2026xriwbs",
@@ -803,17 +802,10 @@
     "emsc_20261207_0000174",
     "emsc_20261207_0000179",
     "us6000ugd1",
-    "emsc_20261207_0000181"
+    "emsc_20261207_0000181",
+    "emsc_20261207_0000190"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261205_0000286",
-      "mag": 4.2,
-      "place": "BANDA SEA",
-      "latitude": -6.33,
-      "longitude": 130.16,
-      "epoch_ms": 1796509292000
-    },
     {
       "id": "emsc_20261205_0000287",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": -8.29,
       "longitude": 120.64,
       "epoch_ms": 1796655075000
+    },
+    {
+      "id": "emsc_20261207_0000190",
+      "mag": 5.0,
+      "place": "GULF OF ADEN",
+      "latitude": 13.034,
+      "longitude": 51.0948,
+      "epoch_ms": 1796657003140
     }
   ]
 }
