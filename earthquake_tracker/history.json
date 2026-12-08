@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xrllnl",
     "emsc_20261130_0000072",
     "aka2026xrlrzq",
     "aka2026xrlxje",
@@ -803,17 +802,10 @@
     "us6000ugxs",
     "us6000ugxt",
     "emsc_20261208_0000064",
-    "emsc_20261208_0000067"
+    "emsc_20261208_0000067",
+    "emsc_20261208_0000068"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ug32",
-      "mag": 4.2,
-      "place": "21 km ENE of La Playa, Mexico",
-      "latitude": 23.1023,
-      "longitude": -109.4659,
-      "epoch_ms": 1796546548447
-    },
     {
       "id": "us6000ug3a",
       "mag": 4.8,
@@ -1205,6 +1197,14 @@
       "latitude": -5.2975,
       "longitude": 151.7435,
       "epoch_ms": 1796706724543
+    },
+    {
+      "id": "emsc_20261208_0000068",
+      "mag": 5.0,
+      "place": "KEPULAUAN BARAT DAYA, INDONESIA",
+      "latitude": -7.4644,
+      "longitude": 128.084,
+      "epoch_ms": 1796709359550
     }
   ]
 }
