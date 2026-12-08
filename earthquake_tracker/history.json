@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xrlxje",
     "emsc_20261130_0000074",
     "attpauwe",
     "us6000uef8",
@@ -803,17 +802,10 @@
     "emsc_20261208_0000067",
     "emsc_20261208_0000068",
     "us6000ugxw",
-    "emsc_20261207_0000321"
+    "emsc_20261207_0000321",
+    "emsc_20261208_0000084"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ug3a",
-      "mag": 4.8,
-      "place": "Fiji region",
-      "latitude": -21.7993,
-      "longitude": -179.8082,
-      "epoch_ms": 1796551206288
-    },
     {
       "id": "us6000ug3f",
       "mag": 4.8,
@@ -1205,6 +1197,14 @@
       "latitude": -7.4644,
       "longitude": 128.084,
       "epoch_ms": 1796709359550
+    },
+    {
+      "id": "emsc_20261208_0000084",
+      "mag": 4.3,
+      "place": "LEYTE, PHILIPPINES",
+      "latitude": 11.62,
+      "longitude": 124.33,
+      "epoch_ms": 1796715098000
     }
   ]
 }
