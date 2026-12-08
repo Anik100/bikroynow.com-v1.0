@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000087",
-    "emsc_20261130_0000090",
     "aka2026xrodbj",
     "aka2026xroajm",
     "emsc_20261130_0000092",
@@ -803,17 +801,11 @@
     "emsc_20261207_0000304",
     "emsc_20261208_0000109",
     "emsc_20261208_0000110",
-    "emsc_20261208_0000124"
+    "emsc_20261208_0000124",
+    "emsc_20261208_0000134",
+    "us6000ugyx"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261206_0000150",
-      "mag": 4.9,
-      "place": "D'ENTRECASTEAUX ISLANDS REGION",
-      "latitude": -10.0884,
-      "longitude": 154.1613,
-      "epoch_ms": 1796559468594
-    },
     {
       "id": "emsc_20261206_0000151",
       "mag": 4.1,
@@ -1205,6 +1197,14 @@
       "latitude": 14.107,
       "longitude": -93.948,
       "epoch_ms": 1796724825000
+    },
+    {
+      "id": "us6000ugyx",
+      "mag": 4.5,
+      "place": "11 km SW of Camargo, Bolivia",
+      "latitude": -20.7143,
+      "longitude": -65.2931,
+      "epoch_ms": 1796731183885
     }
   ]
 }
