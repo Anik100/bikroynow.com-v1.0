@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xrodbj",
     "aka2026xroajm",
     "emsc_20261130_0000092",
     "aka2026xrnlup",
@@ -803,17 +802,10 @@
     "emsc_20261208_0000110",
     "emsc_20261208_0000124",
     "emsc_20261208_0000134",
-    "us6000ugyx"
+    "us6000ugyx",
+    "emsc_20261208_0000147"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261206_0000151",
-      "mag": 4.1,
-      "place": "MINAHASA, SULAWESI, INDONESIA",
-      "latitude": 1.51,
-      "longitude": 124.34,
-      "epoch_ms": 1796560938000
-    },
     {
       "id": "us6000ug3n",
       "mag": 5.2,
@@ -1205,6 +1197,14 @@
       "latitude": -20.7143,
       "longitude": -65.2931,
       "epoch_ms": 1796731183885
+    },
+    {
+      "id": "emsc_20261208_0000147",
+      "mag": 4.0,
+      "place": "OFFSHORE CHIAPAS, MEXICO",
+      "latitude": 15.048,
+      "longitude": -92.786,
+      "epoch_ms": 1796734743000
     }
   ]
 }
