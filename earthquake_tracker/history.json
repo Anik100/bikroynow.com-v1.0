@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xroajm",
     "emsc_20261130_0000092",
     "aka2026xrnlup",
     "emsc_20261130_0000093",
@@ -803,17 +802,10 @@
     "emsc_20261208_0000124",
     "emsc_20261208_0000134",
     "us6000ugyx",
-    "emsc_20261208_0000147"
+    "emsc_20261208_0000147",
+    "emsc_20261208_0000156"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ug3n",
-      "mag": 5.2,
-      "place": "249 km ESE of Tadine, New Caledonia",
-      "latitude": -22.0207,
-      "longitude": 170.2432,
-      "epoch_ms": 1796561258883
-    },
     {
       "id": "emsc_20261206_0000156",
       "mag": 4.1,
@@ -1205,6 +1197,14 @@
       "latitude": 15.048,
       "longitude": -92.786,
       "epoch_ms": 1796734743000
+    },
+    {
+      "id": "emsc_20261208_0000156",
+      "mag": 4.1,
+      "place": "OFFSHORE CHIAPAS, MEXICO",
+      "latitude": 14.83,
+      "longitude": -92.914,
+      "epoch_ms": 1796736368000
     }
   ]
 }
