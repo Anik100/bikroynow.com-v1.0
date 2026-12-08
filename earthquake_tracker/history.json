@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xrkpep",
-    "emsc_20261130_0000067",
     "emsc_20261130_0000069",
     "aka2026xrlces",
     "emsc_20261130_0000071",
@@ -803,17 +801,11 @@
     "emsc_20261208_0000051",
     "emsc_20261208_0000053",
     "us6000ugxm",
-    "emsc_20261208_0000055"
+    "emsc_20261208_0000055",
+    "emsc_20261208_0000062",
+    "us6000ugxs"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261206_0000085",
-      "mag": 4.0,
-      "place": "OFFSHORE GUATEMALA",
-      "latitude": 14.043,
-      "longitude": -92.103,
-      "epoch_ms": 1796536660000
-    },
     {
       "id": "emsc_20261206_0000098",
       "mag": 4.3,
@@ -1205,6 +1197,14 @@
       "latitude": -12.4191,
       "longitude": 166.8031,
       "epoch_ms": 1796703494550
+    },
+    {
+      "id": "us6000ugxs",
+      "mag": 4.7,
+      "place": "87 km SSE of Hihifo, Tonga",
+      "latitude": -16.6883,
+      "longitude": -173.5004,
+      "epoch_ms": 1796706371462
     }
   ]
 }
