@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xrkdus",
     "emsc_20261130_0000059",
     "us6000ueey",
     "emsc_20261130_0000063",
@@ -803,17 +802,10 @@
     "emsc_20261207_0000309",
     "emsc_20261208_0000010",
     "us6000ugww",
-    "emsc_20261207_0000310"
+    "emsc_20261207_0000310",
+    "emsc_20261208_0000015"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261206_0000009",
-      "mag": 4.0,
-      "place": "OAXACA, MEXICO",
-      "latitude": 17.846,
-      "longitude": -97.025,
-      "epoch_ms": 1796517904000
-    },
     {
       "id": "aka2026ychaxe",
       "mag": 4.3,
@@ -1205,6 +1197,14 @@
       "latitude": -8.3807,
       "longitude": 116.7795,
       "epoch_ms": 1796691828260
+    },
+    {
+      "id": "emsc_20261208_0000015",
+      "mag": 4.2,
+      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
+      "latitude": 51.589,
+      "longitude": 176.762,
+      "epoch_ms": 1796691846982
     }
   ]
 }
