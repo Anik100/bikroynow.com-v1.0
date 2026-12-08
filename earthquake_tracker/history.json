@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000069",
     "aka2026xrlces",
     "emsc_20261130_0000071",
     "aka2026xrllnl",
@@ -803,17 +802,10 @@
     "us6000ugxm",
     "emsc_20261208_0000055",
     "emsc_20261208_0000062",
-    "us6000ugxs"
+    "us6000ugxs",
+    "us6000ugxt"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261206_0000098",
-      "mag": 4.3,
-      "place": "KEPULAUAN BARAT DAYA, INDONESIA",
-      "latitude": -7.39,
-      "longitude": 126.61,
-      "epoch_ms": 1796541349000
-    },
     {
       "id": "us6000ug32",
       "mag": 4.2,
@@ -1205,6 +1197,14 @@
       "latitude": -16.6883,
       "longitude": -173.5004,
       "epoch_ms": 1796706371462
+    },
+    {
+      "id": "us6000ugxt",
+      "mag": 5.0,
+      "place": "120 km SSW of Kokopo, Papua New Guinea",
+      "latitude": -5.2975,
+      "longitude": 151.7435,
+      "epoch_ms": 1796706724543
     }
   ]
 }
