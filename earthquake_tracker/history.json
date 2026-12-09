@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "us6000uehy",
     "pt26334002",
     "us6000uei4",
     "emsc_20261130_0000197",
@@ -803,17 +802,10 @@
     "us6000uh7x",
     "emsc_20261209_0000208",
     "us6000uh99",
-    "emsc_20261209_0000217"
+    "emsc_20261209_0000217",
+    "emsc_20261209_0000225"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261207_0000130",
-      "mag": 4.2,
-      "place": "ANTOFAGASTA, CHILE",
-      "latitude": -21.78,
-      "longitude": -68.7,
-      "epoch_ms": 1796641204000
-    },
     {
       "id": "us6000ug9d",
       "mag": 4.9,
@@ -1205,6 +1197,14 @@
       "latitude": -49.0092,
       "longitude": 123.333,
       "epoch_ms": 1796827745490
+    },
+    {
+      "id": "emsc_20261209_0000225",
+      "mag": 4.7,
+      "place": "MYANMAR-INDIA BORDER REGION",
+      "latitude": 25.478,
+      "longitude": 94.94,
+      "epoch_ms": 1796837512850
     }
   ]
 }
