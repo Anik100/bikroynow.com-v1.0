@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "pt26334002",
-    "us6000uei4",
     "emsc_20261130_0000197",
     "emsc_20261130_0000198",
     "emsc_20261130_0000218",
@@ -803,17 +801,11 @@
     "emsc_20261209_0000208",
     "us6000uh99",
     "emsc_20261209_0000217",
-    "emsc_20261209_0000225"
+    "emsc_20261209_0000225",
+    "emsc_20261209_0000227",
+    "us6000uhb3"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ug9d",
-      "mag": 4.9,
-      "place": "180 km NW of Port-Olry, Vanuatu",
-      "latitude": -13.9821,
-      "longitude": 165.8025,
-      "epoch_ms": 1796641733405
-    },
     {
       "id": "emsc_20261207_0000135",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": 25.478,
       "longitude": 94.94,
       "epoch_ms": 1796837512850
+    },
+    {
+      "id": "us6000uhb3",
+      "mag": 5.0,
+      "place": "61 km SSW of Trenggalek, Indonesia",
+      "latitude": -8.5909,
+      "longitude": 111.4983,
+      "epoch_ms": 1796839283179
     }
   ]
 }
