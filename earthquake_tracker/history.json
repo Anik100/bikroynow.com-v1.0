@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xrpueh",
     "emsc_20261130_0000114",
     "aka2026xrqvtk",
     "emsc_20261130_0000116",
@@ -803,17 +802,10 @@
     "emsc_20261208_0000296",
     "emsc_20261209_0000017",
     "emsc_20261209_0000019",
-    "emsc_20261209_0000030"
+    "emsc_20261209_0000030",
+    "emsc_20261209_0000043"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ug75",
-      "mag": 5.0,
-      "place": "6 km WNW of Santa Ana Huista, Guatemala",
-      "latitude": 15.697,
-      "longitude": -91.8821,
-      "epoch_ms": 1796605725021
-    },
     {
       "id": "emsc_20261207_0000021",
       "mag": 4.3,
@@ -1205,6 +1197,14 @@
       "latitude": 15.234,
       "longitude": -94.581,
       "epoch_ms": 1796784433000
+    },
+    {
+      "id": "emsc_20261209_0000043",
+      "mag": 4.6,
+      "place": "OFFSHORE SUCRE, VENEZUELA",
+      "latitude": 10.954,
+      "longitude": -62.3746,
+      "epoch_ms": 1796789040801
     }
   ]
 }
