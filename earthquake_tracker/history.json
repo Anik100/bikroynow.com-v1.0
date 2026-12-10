@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000396",
     "aka2026xswqmh",
     "aka2026xsxeag",
     "emsc_20261130_0000406",
@@ -803,17 +802,10 @@
     "emsc_20261210_0000230",
     "us6000uhhs",
     "emsc_20261210_0000243",
-    "us6000uhj2"
+    "us6000uhj2",
+    "emsc_20261210_0000290"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000156",
-      "mag": 4.1,
-      "place": "OFFSHORE CHIAPAS, MEXICO",
-      "latitude": 14.83,
-      "longitude": -92.914,
-      "epoch_ms": 1796736368000
-    },
     {
       "id": "emsc_20261208_0000219",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": 33.8244,
       "longitude": 82.4206,
       "epoch_ms": 1796925672412
+    },
+    {
+      "id": "emsc_20261210_0000290",
+      "mag": 4.0,
+      "place": "SUMBAWA REGION, INDONESIA",
+      "latitude": -8.3,
+      "longitude": 118.2,
+      "epoch_ms": 1796939114000
     }
   ]
 }
