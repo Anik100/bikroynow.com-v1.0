@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000252",
     "emsc_20261130_0000255",
     "emsc_20261130_0000258",
     "emsc_20261130_0000259",
@@ -803,17 +802,10 @@
     "emsc_20261209_0000251",
     "emsc_20261209_0000269",
     "us6000uhct",
-    "emsc_20261209_0000283"
+    "emsc_20261209_0000283",
+    "us6000uhdh"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ug9i",
-      "mag": 4.6,
-      "place": "2 km ESE of Tarragona, Philippines",
-      "latitude": 7.0431,
-      "longitude": 126.4695,
-      "epoch_ms": 1796646151600
-    },
     {
       "id": "emsc_20261207_0000152",
       "mag": 5.0,
@@ -1205,6 +1197,14 @@
       "latitude": 35.2203,
       "longitude": 23.8382,
       "epoch_ms": 1796855700796
+    },
+    {
+      "id": "us6000uhdh",
+      "mag": 5.0,
+      "place": "Kermadec Islands, New Zealand",
+      "latitude": -30.1991,
+      "longitude": -177.4924,
+      "epoch_ms": 1796859949493
     }
   ]
 }
