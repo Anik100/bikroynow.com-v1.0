@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000359",
-    "emsc_20261130_0000360",
     "emsc_20261130_0000373",
     "emsc_20261130_0000374",
     "emsc_20261130_0000392",
@@ -803,17 +801,11 @@
     "emsc_20261210_0000188",
     "us6000uhgr",
     "emsc_20261210_0000200",
-    "emsc_20261210_0000208"
+    "emsc_20261210_0000208",
+    "emsc_20261210_0000223",
+    "us6000uhhj"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000110",
-      "mag": 4.2,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 14.107,
-      "longitude": -93.948,
-      "epoch_ms": 1796724825000
-    },
     {
       "id": "us6000ugyx",
       "mag": 4.5,
@@ -1205,6 +1197,14 @@
       "latitude": -3.2353,
       "longitude": -77.7227,
       "epoch_ms": 1796908596400
+    },
+    {
+      "id": "us6000uhhj",
+      "mag": 5.1,
+      "place": "Pulau Pulau Tanimbar, Indonesia",
+      "latitude": -7.9559,
+      "longitude": 130.2902,
+      "epoch_ms": 1796919733584
     }
   ]
 }
