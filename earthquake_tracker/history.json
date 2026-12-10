@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000406",
     "emsc_20261201_0000009",
     "emsc_20261201_0000011",
     "us6000uepy",
@@ -803,17 +802,10 @@
     "us6000uhj2",
     "emsc_20261210_0000290",
     "emsc_20261210_0000293",
-    "us6000uhkr"
+    "us6000uhkr",
+    "emsc_20261210_0000310"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000219",
-      "mag": 4.0,
-      "place": "OAXACA, MEXICO",
-      "latitude": 16.518,
-      "longitude": -95.188,
-      "epoch_ms": 1796750703000
-    },
     {
       "id": "emsc_20261208_0000231",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": -8.3,
       "longitude": 118.2,
       "epoch_ms": 1796939114000
+    },
+    {
+      "id": "emsc_20261210_0000310",
+      "mag": 4.0,
+      "place": "KEPULAUAN SANGIHE, INDONESIA",
+      "latitude": 4.85,
+      "longitude": 125.42,
+      "epoch_ms": 1796945186000
     }
   ]
 }
