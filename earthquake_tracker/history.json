@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xsnuop",
-    "emsc_20261130_0000310",
     "emsc_20261130_0000311",
     "emsc_20261130_0000312",
     "aka2026xsoptq",
@@ -803,17 +801,11 @@
     "us6000uhet",
     "emsc_20261210_0000075",
     "emsc_20261210_0000080",
-    "emsc_20261210_0000086"
+    "emsc_20261210_0000086",
+    "emsc_20261210_0000088",
+    "us6000uhf7"
   ],
   "recent_posted_events": [
-    {
-      "id": "us6000ugx6",
-      "mag": 5.0,
-      "place": "180 km SE of Hihifo, Tonga",
-      "latitude": -17.1496,
-      "longitude": -172.6446,
-      "epoch_ms": 1796693331251
-    },
     {
       "id": "emsc_20261208_0000051",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": -1.78,
       "longitude": 139.05,
       "epoch_ms": 1796888546000
+    },
+    {
+      "id": "us6000uhf7",
+      "mag": 4.9,
+      "place": "269 km ESE of Attu Station, Alaska",
+      "latitude": 51.5729,
+      "longitude": 176.5344,
+      "epoch_ms": 1796888382678
     }
   ]
 }
