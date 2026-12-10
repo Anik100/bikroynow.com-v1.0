@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xsppcv",
     "aka2026xsqcuj",
     "emsc_20261130_0000319",
     "us6000ueli",
@@ -803,17 +802,10 @@
     "emsc_20261210_0000097",
     "emsc_20261210_0000133",
     "emsc_20261210_0000156",
-    "emsc_20261210_0000159"
+    "emsc_20261210_0000159",
+    "emsc_20261210_0000162"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000068",
-      "mag": 5.0,
-      "place": "KEPULAUAN BARAT DAYA, INDONESIA",
-      "latitude": -7.4644,
-      "longitude": 128.084,
-      "epoch_ms": 1796709359550
-    },
     {
       "id": "emsc_20261208_0000084",
       "mag": 4.3,
@@ -1205,6 +1197,14 @@
       "latitude": 15.604,
       "longitude": -95.886,
       "epoch_ms": 1796900307000
+    },
+    {
+      "id": "emsc_20261210_0000162",
+      "mag": 4.5,
+      "place": "FIJI REGION",
+      "latitude": -18.8971,
+      "longitude": -178.0828,
+      "epoch_ms": 1796900678707
     }
   ]
 }
