@@ -304,8 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261130_0000392",
-    "us6000ueny",
     "emsc_20261130_0000396",
     "aka2026xswqmh",
     "aka2026xsxeag",
@@ -803,17 +801,11 @@
     "emsc_20261210_0000223",
     "us6000uhhj",
     "emsc_20261210_0000230",
-    "us6000uhhs"
+    "us6000uhhs",
+    "emsc_20261210_0000243",
+    "us6000uhj2"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000147",
-      "mag": 4.0,
-      "place": "OFFSHORE CHIAPAS, MEXICO",
-      "latitude": 15.048,
-      "longitude": -92.786,
-      "epoch_ms": 1796734743000
-    },
     {
       "id": "emsc_20261208_0000156",
       "mag": 4.1,
@@ -1205,6 +1197,14 @@
       "latitude": -23.91,
       "longitude": -66.76,
       "epoch_ms": 1796921808000
+    },
+    {
+      "id": "us6000uhj2",
+      "mag": 4.7,
+      "place": "296 km S of Aqqan, China",
+      "latitude": 33.8244,
+      "longitude": 82.4206,
+      "epoch_ms": 1796925672412
     }
   ]
 }
