@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "aka2026xsnslo",
     "aka2026xsnuop",
     "emsc_20261130_0000310",
     "emsc_20261130_0000311",
@@ -803,17 +802,10 @@
     "emsc_20261210_0000063",
     "us6000uhet",
     "emsc_20261210_0000075",
-    "emsc_20261210_0000080"
+    "emsc_20261210_0000080",
+    "emsc_20261210_0000086"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000015",
-      "mag": 4.2,
-      "place": "RAT ISLANDS, ALEUTIAN ISLANDS",
-      "latitude": 51.589,
-      "longitude": 176.762,
-      "epoch_ms": 1796691846982
-    },
     {
       "id": "us6000ugx6",
       "mag": 5.0,
@@ -1205,6 +1197,14 @@
       "latitude": 18.625,
       "longitude": -103.237,
       "epoch_ms": 1796886055000
+    },
+    {
+      "id": "emsc_20261210_0000086",
+      "mag": 4.2,
+      "place": "NEAR N COAST OF PAPUA, INDONESIA",
+      "latitude": -1.78,
+      "longitude": 139.05,
+      "epoch_ms": 1796888546000
     }
   ]
 }
