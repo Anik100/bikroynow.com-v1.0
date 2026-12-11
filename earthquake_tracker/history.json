@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261201_0000011",
     "us6000uepy",
     "emsc_20261201_0000033",
     "us6000ueqh",
@@ -803,17 +802,10 @@
     "emsc_20261210_0000293",
     "us6000uhkr",
     "emsc_20261210_0000310",
-    "emsc_20261210_0000314"
+    "emsc_20261210_0000314",
+    "emsc_20261211_0000003"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000235",
-      "mag": 4.0,
-      "place": "NEAR N COAST OF PAPUA, INDONESIA",
-      "latitude": -0.52,
-      "longitude": 132.98,
-      "epoch_ms": 1796758496000
-    },
     {
       "id": "emsc_20261208_0000239",
       "mag": 4.6,
@@ -1205,6 +1197,14 @@
       "latitude": -11.0,
       "longitude": -76.17,
       "epoch_ms": 1796946595000
+    },
+    {
+      "id": "emsc_20261211_0000003",
+      "mag": 4.2,
+      "place": "OFFSHORE BIO-BIO, CHILE",
+      "latitude": -37.08,
+      "longitude": -73.94,
+      "epoch_ms": 1796949223000
     }
   ]
 }
