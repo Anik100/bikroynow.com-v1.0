@@ -305,7 +305,6 @@
     "122107480185450344_1993172514729995"
   ],
   "posted_ids": [
-    "aka2026xuivyr",
     "us6000uevw",
     "emsc_20261201_0000262",
     "emsc_20261201_0000269",
@@ -804,17 +803,10 @@
     "attpvudc",
     "emsc_20261211_0000219",
     "emsc_20261210_0000336",
-    "us7000u5lg"
+    "us7000u5lg",
+    "emsc_20261211_0000221"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261209_0000234",
-      "mag": 4.0,
-      "place": "OFF COAST OF CENTRAL AMERICA",
-      "latitude": 7.373,
-      "longitude": -86.8539,
-      "epoch_ms": 1796841788000
-    },
     {
       "id": "us6000uhct",
       "mag": 5.1,
@@ -1206,6 +1198,14 @@
       "latitude": 51.6345,
       "longitude": 179.9356,
       "epoch_ms": 1796995200264
+    },
+    {
+      "id": "emsc_20261211_0000221",
+      "mag": 4.0,
+      "place": "MICHOACAN, MEXICO",
+      "latitude": 18.564,
+      "longitude": -101.004,
+      "epoch_ms": 1796995745000
     }
   ]
 }
