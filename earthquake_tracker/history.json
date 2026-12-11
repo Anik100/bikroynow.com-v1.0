@@ -304,7 +304,6 @@
     "122122859619450344_28979759545023961"
   ],
   "posted_ids": [
-    "emsc_20261201_0000073",
     "emsc_20261201_0000076",
     "emsc_20261201_0000078",
     "emsc_20261201_0000077",
@@ -803,17 +802,10 @@
     "emsc_20261211_0000031",
     "emsc_20261211_0000040",
     "us7000u5im",
-    "emsc_20261211_0000042"
+    "emsc_20261211_0000042",
+    "aka2026yltogv"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261208_0000246",
-      "mag": 4.8,
-      "place": "MINAHASA, SULAWESI, INDONESIA",
-      "latitude": 0.095,
-      "longitude": 123.782,
-      "epoch_ms": 1796760606910
-    },
     {
       "id": "emsc_20261208_0000251",
       "mag": 4.0,
@@ -1205,6 +1197,14 @@
       "latitude": -23.8559,
       "longitude": 179.3795,
       "epoch_ms": 1796958680345
+    },
+    {
+      "id": "aka2026yltogv",
+      "mag": 4.8,
+      "place": "7 km NNW of Minto, Alaska",
+      "latitude": 65.215,
+      "longitude": -149.41,
+      "epoch_ms": 1796965244405
     }
   ]
 }
