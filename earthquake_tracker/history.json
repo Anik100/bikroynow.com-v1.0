@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261201_0000348",
     "emsc_20261202_0000026",
     "emsc_20261202_0000029",
     "us6000ueye",
@@ -806,17 +805,10 @@
     "emsc_20261211_0000300",
     "us7000u5p8",
     "emsc_20261211_0000303",
-    "us7000u5pa"
+    "us7000u5pa",
+    "aka2026ymxavi"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261210_0000031",
-      "mag": 4.0,
-      "place": "OFFSHORE CHIAPAS, MEXICO",
-      "latitude": 14.445,
-      "longitude": -92.423,
-      "epoch_ms": 1796870534000
-    },
     {
       "id": "ew1796872180",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": -37.1114,
       "longitude": 176.8029,
       "epoch_ms": 1797016496870
+    },
+    {
+      "id": "aka2026ymxavi",
+      "mag": 4.1,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "latitude": 51.459,
+      "longitude": 176.985,
+      "epoch_ms": 1797018274509
     }
   ]
 }
