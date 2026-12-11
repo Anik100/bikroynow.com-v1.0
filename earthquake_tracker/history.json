@@ -305,7 +305,6 @@
     "122107480185450344_1993172514729995"
   ],
   "posted_ids": [
-    "emsc_20261201_0000237",
     "us6000uevr",
     "emsc_20261201_0000255",
     "pr2026335000",
@@ -804,17 +803,10 @@
     "emsc_20261211_0000212",
     "emsc_20261211_0000213",
     "emsc_20261211_0000214",
-    "us7000u5ld"
+    "us7000u5ld",
+    "attpvudc"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261209_0000225",
-      "mag": 4.7,
-      "place": "MYANMAR-INDIA BORDER REGION",
-      "latitude": 25.478,
-      "longitude": 94.94,
-      "epoch_ms": 1796837512850
-    },
     {
       "id": "us6000uhb3",
       "mag": 5.0,
@@ -1206,6 +1198,14 @@
       "latitude": -10.924,
       "longitude": 165.684,
       "epoch_ms": 1796992713590
+    },
+    {
+      "id": "attpvudc",
+      "mag": 5.2,
+      "place": "233 km WSW of Adak, Alaska",
+      "latitude": 51.493,
+      "longitude": -179.95,
+      "epoch_ms": 1796995200000
     }
   ]
 }
