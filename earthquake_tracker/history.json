@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000029",
     "us6000ueye",
     "aka2026xuzgkh",
     "emsc_20261202_0000038",
@@ -806,17 +805,10 @@
     "emsc_20261211_0000303",
     "us7000u5pa",
     "aka2026ymxavi",
-    "emsc_20261211_0000305"
+    "emsc_20261211_0000305",
+    "emsc_20261211_0000331"
   ],
   "recent_posted_events": [
-    {
-      "id": "ew1796872180",
-      "mag": 4.0,
-      "place": "53 km SSE of Fort Irwin, California",
-      "latitude": 34.8405,
-      "longitude": -116.3955,
-      "epoch_ms": 1796872175000
-    },
     {
       "id": "emsc_20261210_0000052",
       "mag": 4.1,
@@ -1208,6 +1200,14 @@
       "latitude": 51.459,
       "longitude": 176.985,
       "epoch_ms": 1797018274509
+    },
+    {
+      "id": "emsc_20261211_0000331",
+      "mag": 4.0,
+      "place": "OFF COAST OF MICHOACAN, MEXICO",
+      "latitude": 17.66,
+      "longitude": -104.297,
+      "epoch_ms": 1797025717000
     }
   ]
 }
