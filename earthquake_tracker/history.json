@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000160",
     "us6000uf16",
     "emsc_20261202_0000162",
     "emsc_20261202_0000172",
@@ -806,17 +805,10 @@
     "aka2026yoioes",
     "emsc_20261212_0000193",
     "emsc_20261212_0000200",
-    "us7000u5vj"
+    "us7000u5vj",
+    "emsc_20261212_0000215"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u5im",
-      "mag": 4.6,
-      "place": "south of the Fiji Islands",
-      "latitude": -23.8559,
-      "longitude": 179.3795,
-      "epoch_ms": 1796958680345
-    },
     {
       "id": "aka2026yltogv",
       "mag": 4.8,
@@ -1208,6 +1200,14 @@
       "latitude": -19.6296,
       "longitude": -176.2355,
       "epoch_ms": 1797089722180
+    },
+    {
+      "id": "emsc_20261212_0000215",
+      "mag": 4.1,
+      "place": "SULU ARCHIPELAGO, PHILIPPINES",
+      "latitude": 6.35,
+      "longitude": 120.6,
+      "epoch_ms": 1797093232000
     }
   ]
 }
