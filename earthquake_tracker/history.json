@@ -307,8 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000157",
-    "us6000uf17",
     "emsc_20261202_0000160",
     "us6000uf16",
     "emsc_20261202_0000162",
@@ -806,17 +804,11 @@
     "emsc_20261212_0000179",
     "emsc_20261212_0000183",
     "aka2026yoioes",
-    "emsc_20261212_0000193"
+    "emsc_20261212_0000193",
+    "emsc_20261212_0000200",
+    "us7000u5vj"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261211_0000003",
-      "mag": 4.2,
-      "place": "OFFSHORE BIO-BIO, CHILE",
-      "latitude": -37.08,
-      "longitude": -73.94,
-      "epoch_ms": 1796949223000
-    },
     {
       "id": "us7000u5im",
       "mag": 4.6,
@@ -1208,6 +1200,14 @@
       "latitude": 29.642,
       "longitude": 70.5041,
       "epoch_ms": 1797089437000
+    },
+    {
+      "id": "us7000u5vj",
+      "mag": 4.9,
+      "place": "196 km NNW of Houma, Tonga",
+      "latitude": -19.6296,
+      "longitude": -176.2355,
+      "epoch_ms": 1797089722180
     }
   ]
 }
