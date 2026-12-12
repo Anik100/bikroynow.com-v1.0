@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "aka2026xvdqji",
     "emsc_20261202_0000080",
     "emsc_20261202_0000094",
     "us6000uezw",
@@ -806,17 +805,10 @@
     "emsc_20261212_0000066",
     "emsc_20261212_0000071",
     "emsc_20261212_0000090",
-    "emsc_20261212_0000092"
+    "emsc_20261212_0000092",
+    "emsc_20261212_0000099"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261210_0000156",
-      "mag": 4.5,
-      "place": "PANAMA-COSTA RICA BORDER REGION",
-      "latitude": 8.6655,
-      "longitude": -82.8224,
-      "epoch_ms": 1796899704000
-    },
     {
       "id": "emsc_20261210_0000159",
       "mag": 4.2,
@@ -1208,6 +1200,14 @@
       "latitude": 15.434,
       "longitude": -90.659,
       "epoch_ms": 1797061604000
+    },
+    {
+      "id": "emsc_20261212_0000099",
+      "mag": 5.2,
+      "place": "OFFSHORE CHIAPAS, MEXICO",
+      "latitude": 15.8719,
+      "longitude": -93.9598,
+      "epoch_ms": 1797062361730
     }
   ]
 }
