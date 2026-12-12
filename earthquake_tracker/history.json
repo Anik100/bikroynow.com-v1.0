@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000062",
     "us6000uez8",
     "emsc_20261202_0000067",
     "emsc_20261202_0000074",
@@ -806,17 +805,10 @@
     "emsc_20261212_0000026",
     "us7000u5s4",
     "emsc_20261212_0000051",
-    "us7000u5sj"
+    "us7000u5sj",
+    "emsc_20261212_0000066"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261210_0000086",
-      "mag": 4.2,
-      "place": "NEAR N COAST OF PAPUA, INDONESIA",
-      "latitude": -1.78,
-      "longitude": 139.05,
-      "epoch_ms": 1796888546000
-    },
     {
       "id": "us6000uhf7",
       "mag": 4.9,
@@ -1208,6 +1200,14 @@
       "latitude": -9.706,
       "longitude": 107.9608,
       "epoch_ms": 1797045935187
+    },
+    {
+      "id": "emsc_20261212_0000066",
+      "mag": 4.0,
+      "place": "OFF COAST OF OAXACA, MEXICO",
+      "latitude": 15.251,
+      "longitude": -94.838,
+      "epoch_ms": 1797050026000
     }
   ]
 }
