@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000378",
     "emsc_20261203_0000110",
     "us6000ufa2",
     "emsc_20261203_0000119",
@@ -806,17 +805,10 @@
     "emsc_20261213_0000124",
     "us7000u5zs",
     "emsc_20261213_0000133",
-    "emsc_20261213_0000136"
+    "emsc_20261213_0000136",
+    "emsc_20261213_0000140"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026ymxavi",
-      "mag": 4.1,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "latitude": 51.459,
-      "longitude": 176.985,
-      "epoch_ms": 1797018274509
-    },
     {
       "id": "emsc_20261211_0000331",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": 22.601,
       "longitude": 96.149,
       "epoch_ms": 1797164342000
+    },
+    {
+      "id": "emsc_20261213_0000140",
+      "mag": 4.7,
+      "place": "COQUIMBO, CHILE",
+      "latitude": -30.68,
+      "longitude": -71.42,
+      "epoch_ms": 1797165671000
     }
   ]
 }
