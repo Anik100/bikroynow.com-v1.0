@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000uf8t",
     "emsc_20261203_0000037",
     "us6000uf8v",
     "emsc_20261203_0000040",
@@ -806,17 +805,10 @@
     "emsc_20261213_0000106",
     "us7000u5za",
     "emsc_20261213_0000108",
-    "us7000u5zf"
+    "us7000u5zf",
+    "emsc_20261213_0000109"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261211_0000221",
-      "mag": 4.0,
-      "place": "MICHOACAN, MEXICO",
-      "latitude": 18.564,
-      "longitude": -101.004,
-      "epoch_ms": 1796995745000
-    },
     {
       "id": "emsc_20261211_0000242",
       "mag": 4.3,
@@ -1208,6 +1200,14 @@
       "latitude": -15.7564,
       "longitude": -173.9868,
       "epoch_ms": 1797152327478
+    },
+    {
+      "id": "emsc_20261213_0000109",
+      "mag": 5.0,
+      "place": "MARIANA ISLANDS REGION",
+      "latitude": 13.0897,
+      "longitude": 146.7936,
+      "epoch_ms": 1797152131659
     }
   ]
 }
