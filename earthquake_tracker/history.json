@@ -307,8 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261203_0000156",
-    "us6000ufaj",
     "emsc_20261203_0000160",
     "emsc_20261203_0000161",
     "us6000ufap",
@@ -806,17 +804,11 @@
     "us7000u611",
     "emsc_20261213_0000192",
     "us7000u612",
-    "emsc_20261212_0000207"
+    "emsc_20261212_0000207",
+    "emsc_20261213_0000201",
+    "us7000u616"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261212_0000066",
-      "mag": 4.0,
-      "place": "OFF COAST OF OAXACA, MEXICO",
-      "latitude": 15.251,
-      "longitude": -94.838,
-      "epoch_ms": 1797050026000
-    },
     {
       "id": "emsc_20261212_0000071",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": -21.2741,
       "longitude": -176.7433,
       "epoch_ms": 1797181982362
+    },
+    {
+      "id": "us7000u616",
+      "mag": 5.1,
+      "place": "144 km ESE of Kimbe, Papua New Guinea",
+      "latitude": -6.1878,
+      "longitude": 151.2795,
+      "epoch_ms": 1797185712991
     }
   ]
 }
