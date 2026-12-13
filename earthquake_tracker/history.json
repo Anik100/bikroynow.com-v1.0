@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261203_0000149",
     "aka2026xxljau",
     "us6000ufaf",
     "emsc_20261203_0000156",
@@ -806,17 +805,10 @@
     "emsc_20261213_0000151",
     "us7000u60k",
     "emsc_20261213_0000189",
-    "us7000u611"
+    "us7000u611",
+    "emsc_20261213_0000192"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261212_0000026",
-      "mag": 4.0,
-      "place": "NEAR N COAST OF PAPUA, INDONESIA",
-      "latitude": -1.74,
-      "longitude": 138.53,
-      "epoch_ms": 1797041002000
-    },
     {
       "id": "emsc_20261212_0000051",
       "mag": 4.6,
@@ -1208,6 +1200,14 @@
       "latitude": 39.3,
       "longitude": 142.1,
       "epoch_ms": 1797180810000
+    },
+    {
+      "id": "emsc_20261213_0000192",
+      "mag": 5.1,
+      "place": "TONGA",
+      "latitude": -21.4188,
+      "longitude": -175.9799,
+      "epoch_ms": 1797181972040
     }
   ]
 }
