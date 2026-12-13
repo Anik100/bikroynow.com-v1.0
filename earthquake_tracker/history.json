@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261203_0000132",
     "attpgujp",
     "emsc_20261203_0000149",
     "aka2026xxljau",
@@ -806,17 +805,10 @@
     "emsc_20261213_0000148",
     "us7000u60h",
     "emsc_20261213_0000151",
-    "us7000u60k"
+    "us7000u60k",
+    "emsc_20261213_0000189"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261212_0000024",
-      "mag": 4.0,
-      "place": "SALTA, ARGENTINA",
-      "latitude": -24.45,
-      "longitude": -67.25,
-      "epoch_ms": 1797040998000
-    },
     {
       "id": "emsc_20261212_0000026",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": 38.9154,
       "longitude": 14.5833,
       "epoch_ms": 1797168432235
+    },
+    {
+      "id": "emsc_20261213_0000189",
+      "mag": 4.4,
+      "place": "NEAR EAST COAST OF HONSHU, JAPAN",
+      "latitude": 39.3,
+      "longitude": 142.1,
+      "epoch_ms": 1797180810000
     }
   ]
 }
