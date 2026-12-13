@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000288",
     "us6000uf5f",
     "emsc_20261202_0000299",
     "emsc_20261202_0000304",
@@ -806,17 +805,10 @@
     "emsc_20261213_0000006",
     "us7000u5x9",
     "emsc_20261213_0000017",
-    "us7000u5xh"
+    "us7000u5xh",
+    "emsc_20261213_0000020"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261211_0000135",
-      "mag": 4.1,
-      "place": "NORTHERN SUMATRA, INDONESIA",
-      "latitude": 4.79,
-      "longitude": 96.75,
-      "epoch_ms": 1796977568000
-    },
     {
       "id": "emsc_20261211_0000156",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": 21.7621,
       "longitude": 144.3381,
       "epoch_ms": 1797124547310
+    },
+    {
+      "id": "emsc_20261213_0000020",
+      "mag": 4.3,
+      "place": "GULF OF CALIFORNIA",
+      "latitude": 25.617,
+      "longitude": -110.031,
+      "epoch_ms": 1797124853000
     }
   ]
 }
