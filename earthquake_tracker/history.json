@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000319",
     "aka2026xwkyfz",
     "us6000uf6s",
     "emsc_20261202_0000328",
@@ -806,17 +805,10 @@
     "emsc_20261213_0000027",
     "emsc_20261213_0000030",
     "emsc_20261213_0000032",
-    "us7000u5xn"
+    "us7000u5xn",
+    "emsc_20261213_0000046"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261211_0000190",
-      "mag": 4.1,
-      "place": "SOUTHERN SUMATRA, INDONESIA",
-      "latitude": -1.81,
-      "longitude": 100.72,
-      "epoch_ms": 1796989368000
-    },
     {
       "id": "emsc_20261211_0000201",
       "mag": 4.6,
@@ -1208,6 +1200,14 @@
       "latitude": -6.4967,
       "longitude": 143.3952,
       "epoch_ms": 1797126719600
+    },
+    {
+      "id": "emsc_20261213_0000046",
+      "mag": 4.3,
+      "place": "PHILIPPINE ISLANDS REGION",
+      "latitude": 8.46,
+      "longitude": 127.38,
+      "epoch_ms": 1797135361000
     }
   ]
 }
