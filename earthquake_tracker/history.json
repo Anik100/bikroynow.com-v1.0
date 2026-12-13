@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261202_0000266",
     "emsc_20261202_0000273",
     "us6000uf4y",
     "emsc_20261202_0000286",
@@ -806,17 +805,10 @@
     "us7000u5wn",
     "emsc_20261212_0000266",
     "us7000u5ws",
-    "us7000u5ww"
+    "us7000u5ww",
+    "emsc_20261213_0000006"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261211_0000121",
-      "mag": 4.7,
-      "place": "PANAMA-COSTA RICA BORDER REGION",
-      "latitude": 8.434,
-      "longitude": -82.2247,
-      "epoch_ms": 1796974962000
-    },
     {
       "id": "emsc_20261211_0000130",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": -25.3718,
       "longitude": 179.9431,
       "epoch_ms": 1797112323110
+    },
+    {
+      "id": "emsc_20261213_0000006",
+      "mag": 4.3,
+      "place": "TARAPACA, CHILE",
+      "latitude": -21.3,
+      "longitude": -69.09,
+      "epoch_ms": 1797121945000
     }
   ]
 }
