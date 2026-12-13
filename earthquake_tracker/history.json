@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000uf4y",
     "emsc_20261202_0000286",
     "emsc_20261202_0000288",
     "us6000uf5f",
@@ -806,17 +805,10 @@
     "us7000u5ws",
     "us7000u5ww",
     "emsc_20261213_0000006",
-    "us7000u5x9"
+    "us7000u5x9",
+    "emsc_20261213_0000017"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261211_0000130",
-      "mag": 4.0,
-      "place": "VERACRUZ, MEXICO",
-      "latitude": 17.334,
-      "longitude": -94.503,
-      "epoch_ms": 1796975927000
-    },
     {
       "id": "emsc_20261211_0000135",
       "mag": 4.1,
@@ -1208,6 +1200,14 @@
       "latitude": -21.3,
       "longitude": -69.09,
       "epoch_ms": 1797121945000
+    },
+    {
+      "id": "emsc_20261213_0000017",
+      "mag": 5.1,
+      "place": "MARIANA ISLANDS REGION",
+      "latitude": 21.7621,
+      "longitude": 144.3381,
+      "epoch_ms": 1797124547310
     }
   ]
 }
