@@ -307,8 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ufa2",
-    "emsc_20261203_0000119",
     "emsc_20261203_0000125",
     "us6000ufa4",
     "emsc_20261203_0000132",
@@ -806,17 +804,11 @@
     "emsc_20261213_0000133",
     "emsc_20261213_0000136",
     "emsc_20261213_0000140",
-    "us7000u609"
+    "us7000u609",
+    "emsc_20261213_0000148",
+    "us7000u60h"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261211_0000331",
-      "mag": 4.0,
-      "place": "OFF COAST OF MICHOACAN, MEXICO",
-      "latitude": 17.66,
-      "longitude": -104.297,
-      "epoch_ms": 1797025717000
-    },
     {
       "id": "us7000u5s0",
       "mag": 5.0,
@@ -1208,6 +1200,14 @@
       "latitude": -30.68,
       "longitude": -71.42,
       "epoch_ms": 1797165671000
+    },
+    {
+      "id": "us7000u60h",
+      "mag": 4.5,
+      "place": "253 km NNE of Lospalos, Timor Leste",
+      "latitude": -6.5506,
+      "longitude": 128.169,
+      "epoch_ms": 1797167186617
     }
   ]
 }
