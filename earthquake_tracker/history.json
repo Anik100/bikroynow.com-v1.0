@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "aka2026xxljau",
     "us6000ufaf",
     "emsc_20261203_0000156",
     "us6000ufaj",
@@ -806,17 +805,10 @@
     "us7000u60k",
     "emsc_20261213_0000189",
     "us7000u611",
-    "emsc_20261213_0000192"
+    "emsc_20261213_0000192",
+    "us7000u612"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261212_0000051",
-      "mag": 4.6,
-      "place": "SOUTH OF JAVA, INDONESIA",
-      "latitude": -9.706,
-      "longitude": 107.9608,
-      "epoch_ms": 1797045935187
-    },
     {
       "id": "emsc_20261212_0000066",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": -21.4188,
       "longitude": -175.9799,
       "epoch_ms": 1797181972040
+    },
+    {
+      "id": "us7000u612",
+      "mag": 4.8,
+      "place": "150 km W of Houma, Tonga",
+      "latitude": -21.2741,
+      "longitude": -176.7433,
+      "epoch_ms": 1797181982362
     }
   ]
 }
