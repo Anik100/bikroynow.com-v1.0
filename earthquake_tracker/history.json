@@ -307,8 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261203_0000012",
-    "emsc_20261203_0000027",
     "us6000uf8t",
     "emsc_20261203_0000037",
     "us6000uf8v",
@@ -806,17 +804,11 @@
     "emsc_20261213_0000100",
     "us7000u5z8",
     "emsc_20261213_0000106",
-    "us7000u5za"
+    "us7000u5za",
+    "emsc_20261213_0000108",
+    "us7000u5zf"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u5lg",
-      "mag": 5.1,
-      "place": "238 km W of Adak, Alaska",
-      "latitude": 51.6345,
-      "longitude": 179.9356,
-      "epoch_ms": 1796995200264
-    },
     {
       "id": "emsc_20261211_0000221",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": -10.8172,
       "longitude": 165.4043,
       "epoch_ms": 1797151151240
+    },
+    {
+      "id": "us7000u5zf",
+      "mag": 4.4,
+      "place": "29 km NW of Hihifo, Tonga",
+      "latitude": -15.7564,
+      "longitude": -173.9868,
+      "epoch_ms": 1797152327478
     }
   ]
 }
