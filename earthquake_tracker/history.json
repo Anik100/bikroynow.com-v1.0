@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261204_0000008",
     "us6000ufiu",
     "emsc_20261204_0000007",
     "us6000ufin",
@@ -806,17 +805,10 @@
     "emsc_20261214_0000054",
     "us7000u631",
     "emsc_20261214_0000059",
-    "us7000u639"
+    "us7000u639",
+    "emsc_20261214_0000068"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261212_0000215",
-      "mag": 4.1,
-      "place": "SULU ARCHIPELAGO, PHILIPPINES",
-      "latitude": 6.35,
-      "longitude": 120.6,
-      "epoch_ms": 1797093232000
-    },
     {
       "id": "emsc_20261212_0000220",
       "mag": 4.2,
@@ -1208,6 +1200,14 @@
       "latitude": -7.5759,
       "longitude": 156.0153,
       "epoch_ms": 1797224158474
+    },
+    {
+      "id": "emsc_20261214_0000068",
+      "mag": 4.2,
+      "place": "VANCOUVER ISLAND, CANADA REGION",
+      "latitude": 50.5043,
+      "longitude": -130.2026,
+      "epoch_ms": 1797229099000
     }
   ]
 }
