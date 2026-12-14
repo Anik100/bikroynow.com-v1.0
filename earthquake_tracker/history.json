@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ufiu",
     "emsc_20261204_0000007",
     "us6000ufin",
     "emsc_20261204_0000017",
@@ -806,17 +805,10 @@
     "us7000u631",
     "emsc_20261214_0000059",
     "us7000u639",
-    "emsc_20261214_0000068"
+    "emsc_20261214_0000068",
+    "emsc_20261214_0000072"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261212_0000220",
-      "mag": 4.2,
-      "place": "KURIL ISLANDS",
-      "latitude": 43.4,
-      "longitude": 147.0,
-      "epoch_ms": 1797094650000
-    },
     {
       "id": "us7000u5wb",
       "mag": 4.3,
@@ -1208,6 +1200,14 @@
       "latitude": 50.5043,
       "longitude": -130.2026,
       "epoch_ms": 1797229099000
+    },
+    {
+      "id": "emsc_20261214_0000072",
+      "mag": 4.0,
+      "place": "OFFSHORE CHIAPAS, MEXICO",
+      "latitude": 15.211,
+      "longitude": -93.286,
+      "epoch_ms": 1797230545000
     }
   ]
 }
