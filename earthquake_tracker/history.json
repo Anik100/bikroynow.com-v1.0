@@ -307,8 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ufwu",
-    "emsc_20261205_0000156",
     "emsc_20261205_0000169",
     "us6000ufx5",
     "emsc_20261205_0000172",
@@ -806,17 +804,11 @@
     "emsc_20261215_0000186",
     "emsc_20261215_0000194",
     "emsc_20261215_0000207",
-    "emsc_20261215_0000210"
+    "emsc_20261215_0000210",
+    "emsc_20261215_0000218",
+    "us7000u6dl"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u616",
-      "mag": 5.1,
-      "place": "144 km ESE of Kimbe, Papua New Guinea",
-      "latitude": -6.1878,
-      "longitude": 151.2795,
-      "epoch_ms": 1797185712991
-    },
     {
       "id": "emsc_20261213_0000212",
       "mag": 4.3,
@@ -1208,6 +1200,14 @@
       "latitude": 15.393,
       "longitude": -92.133,
       "epoch_ms": 1797353437000
+    },
+    {
+      "id": "us7000u6dl",
+      "mag": 4.8,
+      "place": "Bonin Islands, Japan region",
+      "latitude": 28.5992,
+      "longitude": 142.6265,
+      "epoch_ms": 1797357126042
     }
   ]
 }
