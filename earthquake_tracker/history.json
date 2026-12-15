@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261205_0000189",
     "emsc_20261205_0000192",
     "us6000ufxa",
     "emsc_20261205_0000234",
@@ -806,17 +805,10 @@
     "us7000u6dl",
     "emsc_20261215_0000223",
     "us7000u6dj",
-    "emsc_20261215_0000229"
+    "emsc_20261215_0000229",
+    "emsc_20261215_0000233"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261213_0000215",
-      "mag": 4.4,
-      "place": "UTTAR PRADESH, INDIA",
-      "latitude": 28.2567,
-      "longitude": 78.2188,
-      "epoch_ms": 1797191517000
-    },
     {
       "id": "emsc_20261213_0000214",
       "mag": 5.5,
@@ -1208,6 +1200,14 @@
       "latitude": 39.69,
       "longitude": 74.04,
       "epoch_ms": 1797360849000
+    },
+    {
+      "id": "emsc_20261215_0000233",
+      "mag": 4.5,
+      "place": "PANAMA-COSTA RICA BORDER REGION",
+      "latitude": 9.02,
+      "longitude": -82.3038,
+      "epoch_ms": 1797361547000
     }
   ]
 }
