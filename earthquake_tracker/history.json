@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ufuz",
     "emsc_20261205_0000077",
     "us6000ufvn",
     "emsc_20261205_0000091",
@@ -806,17 +805,10 @@
     "us7000u6a3",
     "emsc_20261215_0000067",
     "emsc_20261215_0000084",
-    "emsc_20261215_0000087"
+    "emsc_20261215_0000087",
+    "emsc_20261215_0000088"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261213_0000124",
-      "mag": 4.0,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 13.905,
-      "longitude": -93.218,
-      "epoch_ms": 1797158087000
-    },
     {
       "id": "emsc_20261213_0000133",
       "mag": 4.2,
@@ -1208,6 +1200,14 @@
       "latitude": 16.579,
       "longitude": -98.483,
       "epoch_ms": 1797324739000
+    },
+    {
+      "id": "emsc_20261215_0000088",
+      "mag": 4.5,
+      "place": "NEAR COAST OF SOUTHERN PERU",
+      "latitude": -16.146,
+      "longitude": -73.172,
+      "epoch_ms": 1797325384420
     }
   ]
 }
