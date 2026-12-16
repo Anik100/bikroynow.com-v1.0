@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ug32",
     "us6000ug3a",
     "emsc_20261206_0000125",
     "emsc_20261206_0000126",
@@ -806,17 +805,10 @@
     "emsc_20261216_0000107",
     "us7000u6ia",
     "emsc_20261216_0000114",
-    "us7000u6ij"
+    "us7000u6ij",
+    "us7000u6ik"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261214_0000157",
-      "mag": 5.3,
-      "place": "OFF EAST COAST OF KAMCHATKA",
-      "latitude": 52.342,
-      "longitude": 159.457,
-      "epoch_ms": 1797260007320
-    },
     {
       "id": "emsc_20261214_0000180",
       "mag": 4.6,
@@ -1208,6 +1200,14 @@
       "latitude": 38.2825,
       "longitude": 38.7968,
       "epoch_ms": 1797417939180
+    },
+    {
+      "id": "us7000u6ik",
+      "mag": 5.2,
+      "place": "southeast of Easter Island",
+      "latitude": -35.9789,
+      "longitude": -100.7414,
+      "epoch_ms": 1797418439428
     }
   ]
 }
