@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ug1q",
     "emsc_20261206_0000081",
     "emsc_20261206_0000085",
     "emsc_20261206_0000087",
@@ -806,17 +805,10 @@
     "us7000u6h6",
     "emsc_20261216_0000061",
     "emsc_20261216_0000067",
-    "us7000u6hb"
+    "us7000u6hb",
+    "emsc_20261216_0000088"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261214_0000073",
-      "mag": 5.0,
-      "place": "MOZAMBIQUE CHANNEL",
-      "latitude": -23.9955,
-      "longitude": 37.5073,
-      "epoch_ms": 1797230490350
-    },
     {
       "id": "emsc_20261214_0000074",
       "mag": 4.2,
@@ -1208,6 +1200,14 @@
       "latitude": 15.1529,
       "longitude": -93.8549,
       "epoch_ms": 1797400790050
+    },
+    {
+      "id": "emsc_20261216_0000088",
+      "mag": 4.0,
+      "place": "OFFSHORE GUERRERO, MEXICO",
+      "latitude": 16.406,
+      "longitude": -98.901,
+      "epoch_ms": 1797408968000
     }
   ]
 }
