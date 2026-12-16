@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261205_0000277",
     "emsc_20261205_0000286",
     "emsc_20261205_0000287",
     "emsc_20261205_0000297",
@@ -806,17 +805,10 @@
     "emsc_20261215_0000265",
     "aka2026yulqux",
     "emsc_20261216_0000003",
-    "emsc_20261216_0000009"
+    "emsc_20261216_0000009",
+    "emsc_20261216_0000012"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261214_0000019",
-      "mag": 4.1,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 14.144,
-      "longitude": -93.216,
-      "epoch_ms": 1797212075000
-    },
     {
       "id": "us7000u62v",
       "mag": 4.9,
@@ -1208,6 +1200,14 @@
       "latitude": -7.9,
       "longitude": 120.31,
       "epoch_ms": 1797382538000
+    },
+    {
+      "id": "emsc_20261216_0000012",
+      "mag": 5.6,
+      "place": "BONIN ISLANDS, JAPAN REGION",
+      "latitude": 27.4729,
+      "longitude": 139.0056,
+      "epoch_ms": 1797382847910
     }
   ]
 }
