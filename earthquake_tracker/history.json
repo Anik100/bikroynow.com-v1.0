@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261206_0000205",
     "emsc_20261206_0000210",
     "emsc_20261206_0000214",
     "us6000ug4r",
@@ -806,17 +805,10 @@
     "emsc_20261216_0000220",
     "us7000u6k3",
     "emsc_20261216_0000279",
-    "us7000u6m1"
+    "us7000u6m1",
+    "aka2026ywgcde"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261215_0000034",
-      "mag": 4.0,
-      "place": "GRENADA REGION, WINDWARD ISLANDS",
-      "latitude": 11.867,
-      "longitude": -62.066,
-      "epoch_ms": 1797304740000
-    },
     {
       "id": "emsc_20261215_0000051",
       "mag": 4.3,
@@ -1208,6 +1200,14 @@
       "latitude": 59.5955,
       "longitude": 163.9877,
       "epoch_ms": 1797454167493
+    },
+    {
+      "id": "aka2026ywgcde",
+      "mag": 5.7,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "latitude": 51.942,
+      "longitude": 178.179,
+      "epoch_ms": 1797455582336
     }
   ]
 }
