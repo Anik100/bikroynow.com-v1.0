@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261206_0000034",
     "emsc_20261205_0000317",
     "emsc_20261206_0000078",
     "aka2026yconrt",
@@ -806,17 +805,10 @@
     "emsc_20261215_0000299",
     "emsc_20261215_0000268",
     "emsc_20261216_0000043",
-    "us7000u6gw"
+    "us7000u6gw",
+    "us7000u6h6"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261214_0000068",
-      "mag": 4.2,
-      "place": "VANCOUVER ISLAND, CANADA REGION",
-      "latitude": 50.5043,
-      "longitude": -130.2026,
-      "epoch_ms": 1797229099000
-    },
     {
       "id": "emsc_20261214_0000072",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": -22.3665,
       "longitude": -179.5953,
       "epoch_ms": 1797392605683
+    },
+    {
+      "id": "us7000u6h6",
+      "mag": 5.0,
+      "place": "150 km ENE of Santa Cruz das Flores, Portugal",
+      "latitude": 40.0722,
+      "longitude": -29.559,
+      "epoch_ms": 1797396797389
     }
   ]
 }
