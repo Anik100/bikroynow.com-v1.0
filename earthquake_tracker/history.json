@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261206_0000090",
     "emsc_20261205_0000321",
     "emsc_20261206_0000098",
     "us6000ug2p",
@@ -806,17 +805,10 @@
     "emsc_20261216_0000088",
     "emsc_20261216_0000090",
     "emsc_20261216_0000091",
-    "us7000u6hu"
+    "us7000u6hu",
+    "emsc_20261216_0000094"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261214_0000096",
-      "mag": 4.8,
-      "place": "IZU ISLANDS, JAPAN REGION",
-      "latitude": 33.173,
-      "longitude": 140.975,
-      "epoch_ms": 1797238590920
-    },
     {
       "id": "emsc_20261214_0000101",
       "mag": 5.6,
@@ -1208,6 +1200,14 @@
       "latitude": -5.5514,
       "longitude": 150.1676,
       "epoch_ms": 1797408542169
+    },
+    {
+      "id": "emsc_20261216_0000094",
+      "mag": 4.1,
+      "place": "OFF COAST OF CHIAPAS, MEXICO",
+      "latitude": 14.856,
+      "longitude": -94.145,
+      "epoch_ms": 1797409750000
     }
   ]
 }
