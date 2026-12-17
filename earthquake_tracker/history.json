@@ -307,8 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "emsc_20261206_0000307",
-    "emsc_20261207_0000019",
     "us6000ug75",
     "emsc_20261207_0000021",
     "us6000ug7a",
@@ -806,17 +804,11 @@
     "emsc_20261217_0000082",
     "emsc_20261216_0000340",
     "emsc_20261217_0000107",
-    "us7000u6ra"
+    "us7000u6ra",
+    "emsc_20261217_0000124",
+    "us7000u6rk"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261215_0000124",
-      "mag": 4.3,
-      "place": "VANCOUVER ISLAND, CANADA REGION",
-      "latitude": 50.5813,
-      "longitude": -130.293,
-      "epoch_ms": 1797333683000
-    },
     {
       "id": "emsc_20261215_0000147",
       "mag": 4.2,
@@ -1208,6 +1200,14 @@
       "latitude": 36.6415,
       "longitude": -7.3855,
       "epoch_ms": 1797486336220
+    },
+    {
+      "id": "us7000u6rk",
+      "mag": 5.0,
+      "place": "south of Africa",
+      "latitude": -52.726,
+      "longitude": 25.7779,
+      "epoch_ms": 1797495527039
     }
   ]
 }
