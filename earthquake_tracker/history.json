@@ -307,7 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ug9m",
     "emsc_20261207_0000174",
     "emsc_20261207_0000179",
     "us6000ugd1",
@@ -806,17 +805,10 @@
     "us7000u6xp",
     "emsc_20261218_0000029",
     "us7000u6y7",
-    "emsc_20261218_0000033"
+    "emsc_20261218_0000033",
+    "emsc_20261218_0000036"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261216_0000012",
-      "mag": 5.6,
-      "place": "BONIN ISLANDS, JAPAN REGION",
-      "latitude": 27.4729,
-      "longitude": 139.0056,
-      "epoch_ms": 1797382847910
-    },
     {
       "id": "us7000u6gh",
       "mag": 4.5,
@@ -1208,6 +1200,14 @@
       "latitude": 5.94,
       "longitude": 125.11,
       "epoch_ms": 1797565190000
+    },
+    {
+      "id": "emsc_20261218_0000036",
+      "mag": 5.4,
+      "place": "KAMCHATKA PENINSULA, RUSSIA",
+      "latitude": 59.4804,
+      "longitude": 163.9197,
+      "epoch_ms": 1797565528360
     }
   ]
 }
