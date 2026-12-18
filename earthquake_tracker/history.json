@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261208_0000068",
     "us6000ugxw",
     "emsc_20261207_0000321",
     "emsc_20261208_0000084",
@@ -807,17 +806,10 @@
     "us7000u727",
     "emsc_20261218_0000161",
     "us7000u72g",
-    "emsc_20261218_0000181"
+    "emsc_20261218_0000181",
+    "emsc_20261218_0000216"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u6ik",
-      "mag": 5.2,
-      "place": "southeast of Easter Island",
-      "latitude": -35.9789,
-      "longitude": -100.7414,
-      "epoch_ms": 1797418439428
-    },
     {
       "id": "emsc_20261216_0000127",
       "mag": 4.1,
@@ -1209,6 +1201,14 @@
       "latitude": -23.85,
       "longitude": -67.18,
       "epoch_ms": 1797603857000
+    },
+    {
+      "id": "emsc_20261218_0000216",
+      "mag": 4.4,
+      "place": "MADHYA PRADESH, INDIA",
+      "latitude": 22.1222,
+      "longitude": 79.8169,
+      "epoch_ms": 1797617380000
     }
   ]
 }
