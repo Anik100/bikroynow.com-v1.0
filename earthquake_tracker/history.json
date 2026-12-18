@@ -307,8 +307,6 @@
     "122127154833450344_4143983182562032"
   ],
   "posted_ids": [
-    "us6000ugww",
-    "emsc_20261207_0000310",
     "emsc_20261208_0000015",
     "aka2026yfxpjm",
     "us6000ugx4",
@@ -806,17 +804,11 @@
     "emsc_20261218_0000084",
     "aka2026yyyrak",
     "emsc_20261217_0000353",
-    "emsc_20261218_0000089"
+    "emsc_20261218_0000089",
+    "emsc_20261218_0000090",
+    "us7000u71l"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261216_0000067",
-      "mag": 5.3,
-      "place": "OFFSHORE CHIAPAS, MEXICO",
-      "latitude": 15.1529,
-      "longitude": -93.8549,
-      "epoch_ms": 1797400790050
-    },
     {
       "id": "emsc_20261216_0000088",
       "mag": 4.0,
@@ -1208,6 +1200,14 @@
       "latitude": 67.541,
       "longitude": -141.425,
       "epoch_ms": 1797582516869
+    },
+    {
+      "id": "us7000u71l",
+      "mag": 4.9,
+      "place": "180 km S of Lata, Solomon Islands",
+      "latitude": -12.3537,
+      "longitude": 165.7096,
+      "epoch_ms": 1797584278713
     }
   ]
 }
