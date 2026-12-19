@@ -308,8 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261209_0000305",
-    "emsc_20261209_0000309",
     "emsc_20261210_0000020",
     "us6000uhe5",
     "us6000uhe3",
@@ -807,17 +805,11 @@
     "us7000u7bi",
     "us7000u7bh",
     "emsc_20261219_0000266",
-    "us7000u7bn"
+    "us7000u7bn",
+    "emsc_20261219_0000283",
+    "us7000u7bu"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261218_0000066",
-      "mag": 4.2,
-      "place": "NEAR COAST OF NORTHERN PERU",
-      "latitude": -5.32,
-      "longitude": -80.13,
-      "epoch_ms": 1797573859500
-    },
     {
       "id": "emsc_20261218_0000075",
       "mag": 4.6,
@@ -1209,6 +1201,14 @@
       "latitude": 38.9071,
       "longitude": 43.8594,
       "epoch_ms": 1797716182650
+    },
+    {
+      "id": "us7000u7bu",
+      "mag": 4.5,
+      "place": "105 km SSE of Lata, Solomon Islands",
+      "latitude": -11.6288,
+      "longitude": 166.0975,
+      "epoch_ms": 1797717375341
     }
   ]
 }
