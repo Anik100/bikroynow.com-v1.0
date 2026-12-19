@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261209_0000127",
     "emsc_20261209_0000128",
     "us6000uh77",
     "emsc_20261209_0000131",
@@ -807,17 +806,10 @@
     "emsc_20261219_0000074",
     "emsc_20261219_0000090",
     "emsc_20261219_0000100",
-    "us7000u79f"
+    "us7000u79f",
+    "emsc_20261219_0000121"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261217_0000166",
-      "mag": 4.1,
-      "place": "REVILLA GIGEDO ISLANDS REGION",
-      "latitude": 19.684,
-      "longitude": -108.489,
-      "epoch_ms": 1797506749000
-    },
     {
       "id": "emsc_20261217_0000231",
       "mag": 4.9,
@@ -1209,6 +1201,14 @@
       "latitude": 36.24,
       "longitude": 26.71,
       "epoch_ms": 1797669046900
+    },
+    {
+      "id": "emsc_20261219_0000121",
+      "mag": 4.2,
+      "place": "KEPULAUAN BARAT DAYA, INDONESIA",
+      "latitude": -7.15,
+      "longitude": 125.68,
+      "epoch_ms": 1797674923000
     }
   ]
 }
