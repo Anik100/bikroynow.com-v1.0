@@ -308,8 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "us6000uhb3",
-    "emsc_20261209_0000229",
     "emsc_20261209_0000234",
     "emsc_20261209_0000239",
     "emsc_20261209_0000251",
@@ -807,17 +805,11 @@
     "emsc_20261219_0000186",
     "emsc_20261219_0000197",
     "emsc_20261219_0000202",
-    "us7000u7au"
+    "us7000u7au",
+    "emsc_20261219_0000217",
+    "us7000u7b4"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261217_0000316",
-      "mag": 4.2,
-      "place": "KEPULAUAN TALAUD, INDONESIA",
-      "latitude": 3.47,
-      "longitude": 126.82,
-      "epoch_ms": 1797538406000
-    },
     {
       "id": "emsc_20261217_0000340",
       "mag": 4.1,
@@ -1209,6 +1201,14 @@
       "latitude": 51.6404,
       "longitude": 176.6493,
       "epoch_ms": 1797700129681
+    },
+    {
+      "id": "us7000u7b4",
+      "mag": 4.5,
+      "place": "Kermadec Islands, New Zealand",
+      "latitude": -29.0162,
+      "longitude": -178.6966,
+      "epoch_ms": 1797704999491
     }
   ]
 }
