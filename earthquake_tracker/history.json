@@ -308,8 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261209_0000225",
-    "emsc_20261209_0000227",
     "us6000uhb3",
     "emsc_20261209_0000229",
     "emsc_20261209_0000234",
@@ -807,17 +805,11 @@
     "us7000u7af",
     "us7000u7ac",
     "emsc_20261219_0000186",
-    "emsc_20261219_0000197"
+    "emsc_20261219_0000197",
+    "emsc_20261219_0000202",
+    "us7000u7au"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261217_0000304",
-      "mag": 4.8,
-      "place": "SOUTH SANDWICH ISLANDS REGION",
-      "latitude": -58.9473,
-      "longitude": -25.6355,
-      "epoch_ms": 1797533840125
-    },
     {
       "id": "emsc_20261217_0000316",
       "mag": 4.2,
@@ -1209,6 +1201,14 @@
       "latitude": 14.316,
       "longitude": -93.356,
       "epoch_ms": 1797694284000
+    },
+    {
+      "id": "us7000u7au",
+      "mag": 4.4,
+      "place": "271 km ESE of Attu Station, Alaska",
+      "latitude": 51.6404,
+      "longitude": 176.6493,
+      "epoch_ms": 1797700129681
     }
   ]
 }
