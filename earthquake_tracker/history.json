@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261209_0000269",
     "us6000uhct",
     "emsc_20261209_0000283",
     "us6000uhdh",
@@ -807,17 +806,10 @@
     "us7000u7b4",
     "emsc_20261219_0000229",
     "emsc_20261219_0000231",
-    "us7000u7b9"
+    "us7000u7b9",
+    "emsc_20261219_0000238"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u6xp",
-      "mag": 4.5,
-      "place": "277 km SSW of Ambon, Indonesia",
-      "latitude": -5.932,
-      "longitude": 127.0568,
-      "epoch_ms": 1797558056707
-    },
     {
       "id": "emsc_20261218_0000029",
       "mag": 5.3,
@@ -1209,6 +1201,14 @@
       "latitude": -17.7595,
       "longitude": -178.6238,
       "epoch_ms": 1797708537656
+    },
+    {
+      "id": "emsc_20261219_0000238",
+      "mag": 4.1,
+      "place": "OFF E. COAST OF N. ISLAND, N.Z.",
+      "latitude": -36.537,
+      "longitude": 179.8398,
+      "epoch_ms": 1797710521952
     }
   ]
 }
