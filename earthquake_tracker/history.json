@@ -308,8 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "us6000uhdh",
-    "emsc_20261209_0000302",
     "emsc_20261210_0000003",
     "us6000uhdn",
     "emsc_20261209_0000304",
@@ -807,17 +805,11 @@
     "us7000u7b9",
     "emsc_20261219_0000238",
     "emsc_20261219_0000247",
-    "emsc_20261219_0000258"
+    "emsc_20261219_0000258",
+    "emsc_20261219_0000264",
+    "us7000u7bi"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261218_0000036",
-      "mag": 5.4,
-      "place": "KAMCHATKA PENINSULA, RUSSIA",
-      "latitude": 59.4804,
-      "longitude": 163.9197,
-      "epoch_ms": 1797565528360
-    },
     {
       "id": "us7000u6ye",
       "mag": 4.8,
@@ -1209,6 +1201,14 @@
       "latitude": 36.4747,
       "longitude": 29.0827,
       "epoch_ms": 1797712994000
+    },
+    {
+      "id": "us7000u7bi",
+      "mag": 4.7,
+      "place": "181 km SSW of Severo-Kuril\u2019sk, Russia",
+      "latitude": 49.1678,
+      "longitude": 155.1675,
+      "epoch_ms": 1797713599061
     }
   ]
 }
