@@ -308,8 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261210_0000159",
-    "emsc_20261210_0000162",
     "us6000uhgd",
     "emsc_20261210_0000176",
     "emsc_20261210_0000188",
@@ -807,17 +805,11 @@
     "us7000u7da",
     "emsc_20261220_0000142",
     "us7000u7db",
-    "emsc_20261220_0000156"
+    "emsc_20261220_0000156",
+    "emsc_20261220_0000164",
+    "us7000u7df"
   ],
   "recent_posted_events": [
-    {
-      "id": "attq8rv9",
-      "mag": 7.2,
-      "place": "78 km E of Shikotan, Russia",
-      "latitude": 43.8,
-      "longitude": 147.7,
-      "epoch_ms": 1797598485000
-    },
     {
       "id": "emsc_20261218_0000161",
       "mag": 4.9,
@@ -1209,6 +1201,14 @@
       "latitude": 14.089,
       "longitude": -93.297,
       "epoch_ms": 1797741124000
+    },
+    {
+      "id": "us7000u7df",
+      "mag": 4.6,
+      "place": "264 km W of Tual, Indonesia",
+      "latitude": -5.3676,
+      "longitude": 130.3766,
+      "epoch_ms": 1797742149350
     }
   ]
 }
