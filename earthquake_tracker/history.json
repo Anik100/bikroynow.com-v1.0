@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261210_0000332",
     "emsc_20261211_0000009",
     "emsc_20261211_0000025",
     "us7000u5i7",
@@ -807,17 +806,10 @@
     "emsc_20261220_0000227",
     "emsc_20261220_0000239",
     "emsc_20261220_0000245",
-    "us7000u7eh"
+    "us7000u7eh",
+    "emsc_20261220_0000254"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u76d",
-      "mag": 5.0,
-      "place": "57 km WSW of Puerto Madero, Mexico",
-      "latitude": 14.553,
-      "longitude": -92.9272,
-      "epoch_ms": 1797631883794
-    },
     {
       "id": "emsc_20261218_0000290",
       "mag": 5.7,
@@ -1209,6 +1201,14 @@
       "latitude": 9.4576,
       "longitude": -79.6728,
       "epoch_ms": 1797760852000
+    },
+    {
+      "id": "emsc_20261220_0000254",
+      "mag": 5.1,
+      "place": "EASTERN NEW GUINEA REG., P.N.G.",
+      "latitude": -5.2039,
+      "longitude": 146.3522,
+      "epoch_ms": 1797763222330
     }
   ]
 }
