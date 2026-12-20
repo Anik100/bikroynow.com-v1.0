@@ -308,8 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261210_0000243",
-    "us6000uhj2",
     "emsc_20261210_0000290",
     "emsc_20261210_0000293",
     "us6000uhkr",
@@ -807,17 +805,11 @@
     "us7000u7ds",
     "emsc_20261219_0000365",
     "emsc_20261220_0000209",
-    "us7000u7e2"
+    "us7000u7e2",
+    "emsc_20261220_0000212",
+    "us7000u7e5"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261218_0000223",
-      "mag": 4.3,
-      "place": "SOUTH OF FIJI ISLANDS",
-      "latitude": -24.6684,
-      "longitude": -179.0011,
-      "epoch_ms": 1797618541169
-    },
     {
       "id": "emsc_20261218_0000234",
       "mag": 5.0,
@@ -1209,6 +1201,14 @@
       "latitude": -36.2345,
       "longitude": -100.7173,
       "epoch_ms": 1797753672460
+    },
+    {
+      "id": "us7000u7e5",
+      "mag": 4.9,
+      "place": "146 km WSW of Ternate, Indonesia",
+      "latitude": 0.5122,
+      "longitude": 126.098,
+      "epoch_ms": 1797754615179
     }
   ]
 }
