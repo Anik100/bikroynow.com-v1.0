@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261210_0000156",
     "emsc_20261210_0000159",
     "emsc_20261210_0000162",
     "us6000uhgd",
@@ -807,17 +806,10 @@
     "emsc_20261220_0000140",
     "us7000u7da",
     "emsc_20261220_0000142",
-    "us7000u7db"
+    "us7000u7db",
+    "emsc_20261220_0000156"
   ],
   "recent_posted_events": [
-    {
-      "id": "ew1797598180",
-      "mag": 4.2,
-      "place": "36 km W of Lockwood, California",
-      "latitude": 35.9831,
-      "longitude": -121.4905,
-      "epoch_ms": 1797598177000
-    },
     {
       "id": "attq8rv9",
       "mag": 7.2,
@@ -1209,6 +1201,14 @@
       "latitude": -31.247,
       "longitude": 58.4951,
       "epoch_ms": 1797739263646
+    },
+    {
+      "id": "emsc_20261220_0000156",
+      "mag": 4.1,
+      "place": "OFF COAST OF CHIAPAS, MEXICO",
+      "latitude": 14.089,
+      "longitude": -93.297,
+      "epoch_ms": 1797741124000
     }
   ]
 }
