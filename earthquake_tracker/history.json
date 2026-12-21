@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "attpvudc",
     "emsc_20261211_0000219",
     "emsc_20261210_0000336",
     "us7000u5lg",
@@ -807,17 +806,10 @@
     "emsc_20261221_0000216",
     "emsc_20261221_0000219",
     "us7000u7lg",
-    "emsc_20261221_0000223"
+    "emsc_20261221_0000223",
+    "emsc_20261221_0000244"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u7au",
-      "mag": 4.4,
-      "place": "271 km ESE of Attu Station, Alaska",
-      "latitude": 51.6404,
-      "longitude": 176.6493,
-      "epoch_ms": 1797700129681
-    },
     {
       "id": "us7000u7b4",
       "mag": 4.5,
@@ -1209,6 +1201,14 @@
       "latitude": 38.9708,
       "longitude": 43.7077,
       "epoch_ms": 1797856839010
+    },
+    {
+      "id": "emsc_20261221_0000244",
+      "mag": 4.6,
+      "place": "OFF COAST OF BIO-BIO, CHILE",
+      "latitude": -37.38,
+      "longitude": -75.11,
+      "epoch_ms": 1797860104000
     }
   ]
 }
