@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261211_0000167",
     "emsc_20261211_0000173",
     "emsc_20261211_0000175",
     "emsc_20261211_0000180",
@@ -807,17 +806,10 @@
     "emsc_20261221_0000087",
     "emsc_20261221_0000101",
     "emsc_20261221_0000104",
-    "emsc_20261221_0000114"
+    "emsc_20261221_0000114",
+    "aka2026zekxnz"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261219_0000121",
-      "mag": 4.2,
-      "place": "KEPULAUAN BARAT DAYA, INDONESIA",
-      "latitude": -7.15,
-      "longitude": 125.68,
-      "epoch_ms": 1797674923000
-    },
     {
       "id": "emsc_20261219_0000141",
       "mag": 4.1,
@@ -1209,6 +1201,14 @@
       "latitude": 35.8,
       "longitude": 140.9,
       "epoch_ms": 1797836070000
+    },
+    {
+      "id": "aka2026zekxnz",
+      "mag": 4.0,
+      "place": "5 km SSE of Houston, Alaska",
+      "latitude": 61.585,
+      "longitude": -149.782,
+      "epoch_ms": 1797838489924
     }
   ]
 }
