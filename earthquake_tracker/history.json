@@ -308,7 +308,6 @@
     "122121805197450344_1124150503594666"
   ],
   "posted_ids": [
-    "emsc_20261211_0000090",
     "emsc_20261211_0000093",
     "emsc_20261211_0000108",
     "emsc_20261211_0000112",
@@ -807,17 +806,10 @@
     "us7000u7hy",
     "emsc_20261221_0000004",
     "us7000u7ic",
-    "aka2026zdxgsz"
+    "aka2026zdxgsz",
+    "emsc_20261221_0000032"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u789",
-      "mag": 4.6,
-      "place": "16 km S of Nyaungdon, Burma (Myanmar)",
-      "latitude": 16.9002,
-      "longitude": 95.6609,
-      "epoch_ms": 1797652835529
-    },
     {
       "id": "emsc_20261219_0000038",
       "mag": 5.2,
@@ -1209,6 +1201,14 @@
       "latitude": 55.032,
       "longitude": -157.594,
       "epoch_ms": 1797813960544
+    },
+    {
+      "id": "emsc_20261221_0000032",
+      "mag": 4.0,
+      "place": "CENTRAL PERU",
+      "latitude": -8.72,
+      "longitude": -75.65,
+      "epoch_ms": 1797817573000
     }
   ]
 }
