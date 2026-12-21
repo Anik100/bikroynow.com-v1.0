@@ -311,7 +311,6 @@
     "122122312095450344_1624810142467735"
   ],
   "posted_ids": [
-    "emsc_20261211_0000303",
     "us7000u5pa",
     "aka2026ymxavi",
     "emsc_20261211_0000305",
@@ -810,17 +809,10 @@
     "us7000u7pn",
     "emsc_20261221_0000361",
     "aka2026zfirrz",
-    "emsc_20261221_0000373"
+    "emsc_20261221_0000373",
+    "emsc_20261221_0000387"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261220_0000017",
-      "mag": 5.1,
-      "place": "CUBA REGION",
-      "latitude": 19.8928,
-      "longitude": -76.5471,
-      "epoch_ms": 1797726767100
-    },
     {
       "id": "emsc_20261220_0000034",
       "mag": 5.6,
@@ -1212,6 +1204,14 @@
       "latitude": 58.561,
       "longitude": -137.775,
       "epoch_ms": 1797881249401
+    },
+    {
+      "id": "emsc_20261221_0000387",
+      "mag": 4.1,
+      "place": "OFFSHORE OAXACA, MEXICO",
+      "latitude": 15.438,
+      "longitude": -96.476,
+      "epoch_ms": 1797883342000
     }
   ]
 }
