@@ -311,7 +311,6 @@
     "122122312095450344_1624810142467735"
   ],
   "posted_ids": [
-    "emsc_20261211_0000331",
     "emsc_20261211_0000335",
     "us7000u5rr",
     "emsc_20261212_0000018",
@@ -810,17 +809,10 @@
     "emsc_20261221_0000387",
     "emsc_20261221_0000395",
     "us7000u7qc",
-    "emsc_20261221_0000399"
+    "emsc_20261221_0000399",
+    "aka2026zfliol"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261220_0000081",
-      "mag": 4.1,
-      "place": "MINDANAO, PHILIPPINES",
-      "latitude": 6.35,
-      "longitude": 126.9,
-      "epoch_ms": 1797733557000
-    },
     {
       "id": "emsc_20261220_0000113",
       "mag": 4.1,
@@ -1212,6 +1204,14 @@
       "latitude": 7.6776,
       "longitude": -80.8167,
       "epoch_ms": 1797883926778
+    },
+    {
+      "id": "aka2026zfliol",
+      "mag": 5.2,
+      "place": "52 km W of Atka, Alaska",
+      "latitude": 52.178,
+      "longitude": -174.965,
+      "epoch_ms": 1797886025445
     }
   ]
 }
