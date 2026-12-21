@@ -311,7 +311,6 @@
     "122122312095450344_1624810142467735"
   ],
   "posted_ids": [
-    "emsc_20261211_0000296",
     "emsc_20261211_0000300",
     "us7000u5p8",
     "emsc_20261211_0000303",
@@ -810,17 +809,10 @@
     "emsc_20261221_0000351",
     "emsc_20261221_0000356",
     "emsc_20261221_0000359",
-    "us7000u7pn"
+    "us7000u7pn",
+    "emsc_20261221_0000361"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u7bu",
-      "mag": 4.5,
-      "place": "105 km SSE of Lata, Solomon Islands",
-      "latitude": -11.6288,
-      "longitude": 166.0975,
-      "epoch_ms": 1797717375341
-    },
     {
       "id": "emsc_20261220_0000017",
       "mag": 5.1,
@@ -1212,6 +1204,14 @@
       "latitude": 29.1149,
       "longitude": 141.4622,
       "epoch_ms": 1797879331717
+    },
+    {
+      "id": "emsc_20261221_0000361",
+      "mag": 4.2,
+      "place": "SOUTHEASTERN ALASKA",
+      "latitude": 58.561,
+      "longitude": -137.775,
+      "epoch_ms": 1797881249401
     }
   ]
 }
