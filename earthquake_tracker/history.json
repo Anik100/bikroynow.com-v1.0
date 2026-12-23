@@ -312,7 +312,6 @@
     "122110765929450344_1965195227505072"
   ],
   "posted_ids": [
-    "emsc_20261213_0000212",
     "aka2026yqpcvr",
     "emsc_20261213_0000215",
     "emsc_20261213_0000214",
@@ -811,17 +810,10 @@
     "us7000u85u",
     "aka2026zjdtlb",
     "emsc_20261223_0000370",
-    "us7000u87a"
+    "us7000u87a",
+    "emsc_20261223_0000374"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261221_0000359",
-      "mag": 4.1,
-      "place": "OFF COAST OF CENTRAL AMERICA",
-      "latitude": 11.6274,
-      "longitude": -88.0473,
-      "epoch_ms": 1797880659000
-    },
     {
       "id": "us7000u7pn",
       "mag": 5.1,
@@ -1213,6 +1205,14 @@
       "latitude": -30.1158,
       "longitude": -178.4153,
       "epoch_ms": 1798063123595
+    },
+    {
+      "id": "emsc_20261223_0000374",
+      "mag": 4.8,
+      "place": "KERMADEC ISLANDS, NEW ZEALAND",
+      "latitude": -30.3879,
+      "longitude": -177.3692,
+      "epoch_ms": 1798063118440
     }
   ]
 }
