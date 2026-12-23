@@ -312,8 +312,6 @@
     "122110765929450344_1965195227505072"
   ],
   "posted_ids": [
-    "emsc_20261213_0000071",
-    "emsc_20261213_0000076",
     "us7000u5yi",
     "emsc_20261213_0000100",
     "us7000u5z8",
@@ -811,25 +809,11 @@
     "emsc_20261223_0000068",
     "emsc_20261223_0000085",
     "emsc_20261223_0000095",
-    "us7000u81e"
+    "us7000u81e",
+    "emsc_20261223_0000098",
+    "emsc_20261223_0000096"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261221_0000081",
-      "mag": 4.2,
-      "place": "NORTH OF HALMAHERA, INDONESIA",
-      "latitude": 3.31,
-      "longitude": 128.11,
-      "epoch_ms": 1797828209000
-    },
-    {
-      "id": "emsc_20261221_0000101",
-      "mag": 4.2,
-      "place": "PAPUA, INDONESIA",
-      "latitude": -4.8,
-      "longitude": 137.0,
-      "epoch_ms": 1797832714000
-    },
     {
       "id": "emsc_20261221_0000104",
       "mag": 4.0,
@@ -1213,6 +1197,22 @@
       "latitude": -23.7772,
       "longitude": 179.9064,
       "epoch_ms": 1798009852179
+    },
+    {
+      "id": "emsc_20261223_0000098",
+      "mag": 4.0,
+      "place": "OFFSHORE GUERRERO, MEXICO",
+      "latitude": 17.677,
+      "longitude": -102.149,
+      "epoch_ms": 1798010176000
+    },
+    {
+      "id": "emsc_20261223_0000096",
+      "mag": 4.4,
+      "place": "MINDANAO, PHILIPPINES",
+      "latitude": 6.33,
+      "longitude": 126.17,
+      "epoch_ms": 1798010783000
     }
   ]
 }
