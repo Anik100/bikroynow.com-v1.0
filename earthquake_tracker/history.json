@@ -312,7 +312,6 @@
     "122110765929450344_1965195227505072"
   ],
   "posted_ids": [
-    "aka2026yqpcvr",
     "emsc_20261213_0000215",
     "emsc_20261213_0000214",
     "us7000u61d",
@@ -811,17 +810,10 @@
     "aka2026zjdtlb",
     "emsc_20261223_0000370",
     "us7000u87a",
-    "emsc_20261223_0000374"
+    "emsc_20261223_0000374",
+    "emsc_20261223_0000377"
   ],
   "recent_posted_events": [
-    {
-      "id": "us7000u7pn",
-      "mag": 5.1,
-      "place": "Izu Islands, Japan region",
-      "latitude": 29.1149,
-      "longitude": 141.4622,
-      "epoch_ms": 1797879331717
-    },
     {
       "id": "emsc_20261221_0000361",
       "mag": 4.2,
@@ -1213,6 +1205,14 @@
       "latitude": -30.3879,
       "longitude": -177.3692,
       "epoch_ms": 1798063118440
+    },
+    {
+      "id": "emsc_20261223_0000377",
+      "mag": 5.1,
+      "place": "NEW BRITAIN REGION, P.N.G.",
+      "latitude": -5.5853,
+      "longitude": 150.7205,
+      "epoch_ms": 1798063873280
     }
   ]
 }
