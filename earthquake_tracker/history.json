@@ -312,9 +312,6 @@
     "122110765929450344_1965195227505072"
   ],
   "posted_ids": [
-    "emsc_20261213_0000124",
-    "us7000u5zs",
-    "emsc_20261213_0000133",
     "emsc_20261213_0000136",
     "emsc_20261213_0000140",
     "us7000u609",
@@ -811,25 +808,12 @@
     "emsc_20261223_0000189",
     "emsc_20261223_0000197",
     "us7000u82u",
-    "emsc_20261223_0000211"
+    "emsc_20261223_0000211",
+    "emsc_20261223_0000236",
+    "emsc_20261223_0000230",
+    "us7000u837"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261221_0000216",
-      "mag": 4.0,
-      "place": "OFFSHORE ARAUCANIA, CHILE",
-      "latitude": -39.01,
-      "longitude": -73.47,
-      "epoch_ms": 1797856257000
-    },
-    {
-      "id": "emsc_20261221_0000223",
-      "mag": 5.3,
-      "place": "EASTERN TURKEY",
-      "latitude": 38.9708,
-      "longitude": 43.7077,
-      "epoch_ms": 1797856839010
-    },
     {
       "id": "emsc_20261221_0000244",
       "mag": 4.6,
@@ -1213,6 +1197,22 @@
       "latitude": 19.536,
       "longitude": -108.511,
       "epoch_ms": 1798033007000
+    },
+    {
+      "id": "emsc_20261223_0000230",
+      "mag": 4.0,
+      "place": "JAVA, INDONESIA",
+      "latitude": -8.86,
+      "longitude": 109.93,
+      "epoch_ms": 1798037412000
+    },
+    {
+      "id": "us7000u837",
+      "mag": 5.0,
+      "place": "Southwest Indian Ridge",
+      "latitude": -31.2604,
+      "longitude": 58.4561,
+      "epoch_ms": 1798036702906
     }
   ]
 }
