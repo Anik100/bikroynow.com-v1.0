@@ -312,7 +312,6 @@
     "122110765929450344_1965195227505072"
   ],
   "posted_ids": [
-    "us7000u61t",
     "emsc_20261213_0000246",
     "emsc_20261213_0000248",
     "us7000u61z",
@@ -811,17 +810,10 @@
     "emsc_20261224_0000004",
     "emsc_20261224_0000027",
     "emsc_20261224_0000031",
-    "us7000u88z"
+    "us7000u88z",
+    "us7000u890"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261221_0000417",
-      "mag": 4.4,
-      "place": "SOUTH OF JAVA, INDONESIA",
-      "latitude": -10.32,
-      "longitude": 111.78,
-      "epoch_ms": 1797887875000
-    },
     {
       "id": "emsc_20261221_0000419",
       "mag": 4.4,
@@ -1213,6 +1205,14 @@
       "latitude": 33.5,
       "longitude": 132.4,
       "epoch_ms": 1798077330000
+    },
+    {
+      "id": "us7000u890",
+      "mag": 4.6,
+      "place": "254 km SSE of Amahai, Indonesia",
+      "latitude": -5.4834,
+      "longitude": 129.7653,
+      "epoch_ms": 1798077851887
     }
   ]
 }
