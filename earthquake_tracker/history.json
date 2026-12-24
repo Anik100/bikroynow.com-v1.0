@@ -312,7 +312,6 @@
     "122110765929450344_1965195227505072"
   ],
   "posted_ids": [
-    "emsc_20261213_0000288",
     "emsc_20261214_0000119",
     "emsc_20261214_0000125",
     "emsc_20261214_0000132",
@@ -811,17 +810,10 @@
     "us7000u8c3",
     "emsc_20261224_0000243",
     "us7000u8cb",
-    "emsc_20261224_0000244"
+    "emsc_20261224_0000244",
+    "us7000u8cg"
   ],
   "recent_posted_events": [
-    {
-      "id": "aka2026zgurkd",
-      "mag": 4.1,
-      "place": "68 km WNW of Happy Valley, Alaska",
-      "latitude": 60.108,
-      "longitude": -152.927,
-      "epoch_ms": 1797949613778
-    },
     {
       "id": "emsc_20261222_0000283",
       "mag": 4.7,
@@ -1213,6 +1205,14 @@
       "latitude": -13.17,
       "longitude": -76.78,
       "epoch_ms": 1798132365000
+    },
+    {
+      "id": "us7000u8cg",
+      "mag": 5.0,
+      "place": "Southwest Indian Ridge",
+      "latitude": -31.2808,
+      "longitude": 58.4175,
+      "epoch_ms": 1798133711036
     }
   ]
 }
