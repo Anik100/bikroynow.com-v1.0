@@ -313,7 +313,6 @@
     "122127479235450344_1689015819431778"
   ],
   "posted_ids": [
-    "emsc_20261215_0000020",
     "us7000u693",
     "emsc_20261215_0000025",
     "us7000u694",
@@ -812,17 +811,10 @@
     "us7000u8ek",
     "emsc_20261225_0000061",
     "us7000u8ep",
-    "emsc_20261225_0000070"
+    "emsc_20261225_0000070",
+    "emsc_20261225_0000078"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261223_0000049",
-      "mag": 4.7,
-      "place": "BONIN ISLANDS, JAPAN REGION",
-      "latitude": 27.6455,
-      "longitude": 140.1823,
-      "epoch_ms": 1797995275660
-    },
     {
       "id": "emsc_20261223_0000051",
       "mag": 4.0,
@@ -1214,6 +1206,14 @@
       "latitude": -27.0567,
       "longitude": 26.5181,
       "epoch_ms": 1798166829136
+    },
+    {
+      "id": "emsc_20261225_0000078",
+      "mag": 4.5,
+      "place": "KEPULAUAN TALAUD, INDONESIA",
+      "latitude": 4.74,
+      "longitude": 126.1,
+      "epoch_ms": 1798177716000
     }
   ]
 }
