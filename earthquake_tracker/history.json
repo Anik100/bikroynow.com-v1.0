@@ -314,8 +314,6 @@
     "122113907097450344_1801749107507716"
   ],
   "posted_ids": [
-    "us7000u693",
-    "emsc_20261215_0000025",
     "us7000u694",
     "emsc_20261215_0000032",
     "us7000u699",
@@ -813,17 +811,11 @@
     "emsc_20261225_0000061",
     "us7000u8ep",
     "emsc_20261225_0000070",
-    "emsc_20261225_0000078"
+    "emsc_20261225_0000078",
+    "emsc_20261225_0000091",
+    "aka2026zlughb"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261223_0000051",
-      "mag": 4.0,
-      "place": "NEAR THE COAST OF WESTERN TURKEY",
-      "latitude": 39.0477,
-      "longitude": 26.507,
-      "epoch_ms": 1797997795300
-    },
     {
       "id": "emsc_20261223_0000085",
       "mag": 4.4,
@@ -1215,6 +1207,14 @@
       "latitude": 4.74,
       "longitude": 126.1,
       "epoch_ms": 1798177716000
+    },
+    {
+      "id": "aka2026zlughb",
+      "mag": 4.0,
+      "place": "41 km W of Anchor Point, Alaska",
+      "latitude": 59.808,
+      "longitude": -152.574,
+      "epoch_ms": 1798182740770
     }
   ]
 }
