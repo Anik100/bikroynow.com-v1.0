@@ -345,9 +345,6 @@
     "122117756493450344_29211689791748814"
   ],
   "posted_ids": [
-    "emsc_20261215_0000065",
-    "us7000u6a3",
-    "emsc_20261215_0000067",
     "emsc_20261215_0000084",
     "emsc_20261215_0000087",
     "emsc_20261215_0000088",
@@ -844,25 +841,12 @@
     "emsc_20261225_0000158",
     "emsc_20261225_0000180",
     "emsc_20261225_0000200",
-    "emsc_20261225_0000203"
+    "emsc_20261225_0000203",
+    "emsc_20261225_0000218",
+    "aka2026zmlkgb",
+    "emsc_20261225_0000219"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261223_0000130",
-      "mag": 4.2,
-      "place": "TARAPACA, CHILE",
-      "latitude": -20.28,
-      "longitude": -68.76,
-      "epoch_ms": 1798017072000
-    },
-    {
-      "id": "emsc_20261223_0000131",
-      "mag": 4.0,
-      "place": "CENTRAL PERU",
-      "latitude": -12.45,
-      "longitude": -74.74,
-      "epoch_ms": 1798017677000
-    },
     {
       "id": "us7000u82k",
       "mag": 4.5,
@@ -1246,6 +1230,22 @@
       "latitude": 14.654,
       "longitude": -93.594,
       "epoch_ms": 1798208592000
+    },
+    {
+      "id": "aka2026zmlkgb",
+      "mag": 4.2,
+      "place": "40 km E of Yakutat, Alaska",
+      "latitude": 59.524,
+      "longitude": -139.005,
+      "epoch_ms": 1798213598037
+    },
+    {
+      "id": "emsc_20261225_0000219",
+      "mag": 4.9,
+      "place": "OFF COAST OF CHIAPAS, MEXICO",
+      "latitude": 13.787,
+      "longitude": -93.2365,
+      "epoch_ms": 1798211896354
     }
   ]
 }
