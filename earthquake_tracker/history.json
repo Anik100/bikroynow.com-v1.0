@@ -312,8 +312,6 @@
     "122110765929450344_1965195227505072"
   ],
   "posted_ids": [
-    "us7000u66t",
-    "emsc_20261214_0000236",
     "us7000u66z",
     "emsc_20261215_0000005",
     "emsc_20261214_0000271",
@@ -811,17 +809,11 @@
     "us7000u8dl",
     "emsc_20261225_0000009",
     "emsc_20261225_0000037",
-    "emsc_20261225_0000041"
+    "emsc_20261225_0000041",
+    "emsc_20261225_0000044",
+    "us7000u8ek"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261223_0000024",
-      "mag": 4.1,
-      "place": "OFF COAST OF CHIAPAS, MEXICO",
-      "latitude": 15.011,
-      "longitude": -94.432,
-      "epoch_ms": 1797989195000
-    },
     {
       "id": "emsc_20261223_0000049",
       "mag": 4.7,
@@ -1213,6 +1205,14 @@
       "latitude": -6.73,
       "longitude": 128.46,
       "epoch_ms": 1798166996000
+    },
+    {
+      "id": "us7000u8ek",
+      "mag": 4.8,
+      "place": "17 km WSW of Orkney, South Africa",
+      "latitude": -27.0567,
+      "longitude": 26.5181,
+      "epoch_ms": 1798166829136
     }
   ]
 }
