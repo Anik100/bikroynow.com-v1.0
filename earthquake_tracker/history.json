@@ -345,7 +345,6 @@
     "122117756493450344_29211689791748814"
   ],
   "posted_ids": [
-    "us7000u6fx",
     "emsc_20261216_0000026",
     "us7000u6gh",
     "emsc_20261216_0000030",
@@ -844,17 +843,10 @@
     "emsc_20261226_0000089",
     "us7000u8mi",
     "emsc_20261226_0000094",
-    "emsc_20261226_0000106"
+    "emsc_20261226_0000106",
+    "us7000u8mq"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261223_0000377",
-      "mag": 5.1,
-      "place": "NEW BRITAIN REGION, P.N.G.",
-      "latitude": -5.5853,
-      "longitude": 150.7205,
-      "epoch_ms": 1798063873280
-    },
     {
       "id": "emsc_20261223_0000380",
       "mag": 5.0,
@@ -1246,6 +1238,14 @@
       "latitude": -23.9,
       "longitude": -70.21,
       "epoch_ms": 1798273544000
+    },
+    {
+      "id": "us7000u8mq",
+      "mag": 5.1,
+      "place": "0 km WNW of Yunjin, China",
+      "latitude": 29.0843,
+      "longitude": 105.6369,
+      "epoch_ms": 1798275487116
     }
   ]
 }
