@@ -345,7 +345,6 @@
     "122117756493450344_29211689791748814"
   ],
   "posted_ids": [
-    "us7000u6gp",
     "emsc_20261216_0000033",
     "us7000u6gr",
     "emsc_20261215_0000299",
@@ -844,17 +843,10 @@
     "us7000u8mq",
     "emsc_20261226_0000113",
     "us7000u8mn",
-    "emsc_20261226_0000117"
+    "emsc_20261226_0000117",
+    "emsc_20261226_0000141"
   ],
   "recent_posted_events": [
-    {
-      "id": "emsc_20261223_0000407",
-      "mag": 4.1,
-      "place": "CENTRAL MONGOLIA",
-      "latitude": 45.0523,
-      "longitude": 107.1567,
-      "epoch_ms": 1798069476120
-    },
     {
       "id": "emsc_20261224_0000004",
       "mag": 4.4,
@@ -1246,6 +1238,14 @@
       "latitude": 17.603,
       "longitude": -94.636,
       "epoch_ms": 1798276345000
+    },
+    {
+      "id": "emsc_20261226_0000141",
+      "mag": 4.0,
+      "place": "PHILIPPINE ISLANDS REGION",
+      "latitude": 11.12,
+      "longitude": 126.23,
+      "epoch_ms": 1798288360000
     }
   ]
 }
